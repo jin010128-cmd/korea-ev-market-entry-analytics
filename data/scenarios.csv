@@ -1,0 +1,4 @@
+scenario,market_growth_2027,segment_fraction,attainable_share,outlets,units_per_outlet_month,productive_months,msrp_mkrw,discount_mkrw,landed_cost_mkrw,channel_mkrw,warranty_mkrw,other_variable_mkrw,fixed_launch_mkrw,consumer_subsidy_mkrw
+Downside,-0.10,0.20,0.012,4,22,9,38.9,1.5,27.5,3.2,1.1,1.0,3200,0
+Base,0.10,0.30,0.022,6,24,10,39.9,0.8,26.2,2.7,0.9,0.8,3500,3
+Upside,0.25,0.40,0.030,8,30,11,40.9,0.5,25.0,2.4,0.7,0.7,4200,5

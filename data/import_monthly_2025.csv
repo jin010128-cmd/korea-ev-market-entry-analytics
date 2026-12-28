@@ -1,0 +1,13 @@
+month,total,bev,hybrid,gasoline,diesel,tesla,byd,source_id,observation_type,note
+2025-01,15229,635,11551,2834,209,5,0,K25M01,reported,BYD not listed; zero in published member table
+2025-02,20199,3757,13013,3226,203,2222,0,K25M02,reported,Fuel table BEV 3757 reconciles total; displacement paragraph 3727 inconsistent
+2025-03,25229,5658,15643,3632,296,2591,10,K25M03,reported,Member registration
+2025-04,21495,3712,13691,3680,412,1447,543,K25M04,reported,Member registration
+2025-05,28189,9533,15027,3280,349,6570,513,K25M05,reported,Member registration
+2025-06,27779,9125,14916,3470,268,6377,220,K25M06,reported,Member registration
+2025-07,27090,10193,13469,3103,325,7357,292,K25M07,reported,Member registration
+2025-08,27304,10855,13442,2744,263,7974,369,K25M08,reported,Member registration
+2025-09,32834,12898,16585,3112,239,9069,1020,K25M09,reported,Member registration
+2025-10,24064,6922,14389,2619,134,4350,824,K25M10,reported,Member registration
+2025-11,29357,10757,15064,3210,326,7632,1164,K25M11,reported,Member registration
+2025-12,28608,7208,17428,3602,370,4322,1152,K25FY,derived_residual,Annual totals minus Jan-Nov; not independent December fuel or brand observation

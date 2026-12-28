@@ -1,0 +1,48 @@
+id,publisher,title,url,scope
+NABO,NABO,2026 eco-friendly vehicle transition and subsidy policy assessment (table p38),https://www.nabo.go.kr/board/file/down.do?fid=33319731#page=38,National new registrations all vehicle types excludes revived registration; 2021-2026 H1
+K25FY,KAIDA,2025 annual imported passenger new registrations,https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=58658&bbsType=kaida&boardSeq=15,Member passenger registration all fuel types and fuel totals
+K25M11,KAIDA,November 2025 imported passenger new registrations,https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=58590&bbsType=kaida&boardSeq=15,November comparison
+K26M01,KAIDA,January 2026 imported passenger new registrations,https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=58741&bbsType=kaida&boardSeq=15,Monthly
+K26M02,KAIDA,February 2026 imported passenger new registrations,https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=58816&bbsType=kaida&boardSeq=15,Monthly
+K26M03,KAIDA,March 2026 imported passenger new registrations,https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=58923&bbsType=kaida&boardSeq=15,Monthly
+K26M04,KAIDA,April 2026 imported passenger new registrations,https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=59030&bbsType=kaida&boardSeq=15,Monthly
+K26M05,Hankyung (KAIDA release),May 2026 imported passenger new registrations,https://www.hankyung.com/article/202606046583P,Republished KAIDA press release; cross-check Mobilitypost
+K26M06,KAIDA,June 2026 imported passenger new registrations,https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=59202&bbsType=kaida&boardSeq=15,Monthly
+K26M07,KAIDA,July 2026 imported passenger new registrations,https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=59313&bbsType=kaida&boardSeq=15,Monthly
+K26M08,KAIDA,August 2026 imported passenger new registrations,https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=59393&bbsType=kaida&boardSeq=15,Monthly
+K26M09,KAIDA,September 2026 imported passenger new registrations,https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=59485&bbsType=kaida&boardSeq=15,Monthly
+K26M10,KAIDA,October 2026 imported passenger new registrations,https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=59622&bbsType=kaida&boardSeq=15,Monthly
+K26M11,KAIDA,November 2026 imported passenger new registrations,https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=59759&bbsType=kaida&boardSeq=15,Monthly and 11-month YTD totals
+KAIDA_SCOPE,KAIDA,Statistics methodology,https://www.kaida.co.kr/ko/statistics/analysisStatistics.do?programId=515,Member passenger car registrations excludes grey imports used and commercial vehicles
+KAIDA_OWNER,KAIDA,Registration classification,https://www.kaida.co.kr/ko/statistics/NewRegistList.do,Legal-owner type not end user; corporate includes leasing and rental
+ATTO_PRICE,BYD Korea,ATTO 3 Plus model pricing,https://www.bydauto.kr/car/byd-atto3,Live price
+ATTO_SPEC,BYD Korea,ATTO 3 catalog,https://www.bydauto.kr/static/file/BYD_ATTO_3_Catalog.pdf#page=6,2026 catalog combined certified range
+EV3_PRICE,Kia Korea,EV3 price,https://www.kia.com/kr/vehicles/ev3/price,Standard Air price
+EV3_SPEC,Kia Korea,EV3 specification,https://www.kia.com/kr/vehicles/ev3/specification/,Korean government combined range
+SEAL_PRICE,BYD Korea,SEALION 7 prices,https://www.bydauto.kr/car/byd-sealion7,Live price
+SEAL_SPEC,BYD Korea,SEALION 7 launch 2025-09-08,https://www.bydauto.kr/brand/news-view/46,Korean combined range and battery
+IONIQ_PRICE,Hyundai Korea,IONIQ 5 price 2026-12-01,https://www.hyundai.com/kr/ko/e/vehicles/ioniq5/price,Standard exact price and battery
+TESLA_PRICE,Tesla Korea,Model Y order price,https://www.tesla.com/ko_kr/modely/design?group=COMPARE_MODELY_CARD&modal=comparefeatures,Premium RWD price including VAT
+TESLA_SPEC,Tesla Korea,Korean certified range,https://www.tesla.com/ko_KR/support/range-calculator-ref,Premium RWD under Model Y
+SURVEY1,KAIDA x ConsumerInsight,2026 EV market survey part 1 2026-11-24,https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=59705&bbsType=kaida&boardSeq=15,External survey sample and intent
+SURVEY2,KAIDA x ConsumerInsight,2026 EV market survey part 2 2026-12-15,https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=59802&bbsType=kaida&boardSeq=15,Imported EV buyers profiles and UX
+POLICY,EV portal,Subsidy eligibility and application,https://ev.or.kr/nportal/buySupprt/initSubsiGuideAction.do,2026 price coefficient; certification and local conditions
+POLICY27,MCEE,2026 subsidy reform announcement and anticipated 2027 changes,https://www.mcee.go.kr/home/web/board/read.do?boardId=1832380&boardMasterId=939&menuId=10598,2027 thresholds announced; verify final regulation before launch
+VAT,Invest KOREA,National tax,https://www.investkorea.org/ik-en/cntnts/i-389/web.do,Domestic VAT 10 percent
+K25M01,KAIDA,January 2025 imported passenger new registrations,https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=57579&bbsType=kaida&boardSeq=15,Monthly
+K25M02,KAIDA,February 2025 imported passenger new registrations,https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=57670&bbsType=kaida&boardSeq=15,Fuel table 3757 reconciles volume; displacement paragraph inconsistent
+K25M03,KAIDA,March 2025 imported passenger new registrations,https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=57765&bbsType=kaida&boardSeq=15,Monthly
+K25M04,KAIDA,April 2025 imported passenger new registrations,https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=57880&bbsType=kaida&boardSeq=15,Monthly
+K25M05,KAIDA,May 2025 imported passenger new registrations,https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=57969&bbsType=kaida&boardSeq=15,Monthly
+K25M06,KAIDA,June 2025 imported passenger new registrations,https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=58050&bbsType=kaida&boardSeq=15,Monthly
+K25M07,KAIDA,July 2025 imported passenger new registrations,https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=58158&bbsType=kaida&boardSeq=15,Monthly
+K25M08,KAIDA,August 2025 imported passenger new registrations,https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=58254&bbsType=kaida&boardSeq=15,Monthly
+K25M09,KAIDA,September 2025 imported passenger new registrations,https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=58380&bbsType=kaida&boardSeq=15,Monthly
+K25M10,KAIDA,October 2025 imported passenger new registrations,https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=58473&bbsType=kaida&boardSeq=15,Monthly
+EV5_PRICE,Kia Korea,EV5 price 2026-12-01,https://www.kia.com/kr/vehicles/ev5/price/,Air Standard after eco-tax benefit
+EV5_SPEC,Kia Korea,EV5 specification,https://www.kia.com/kr/vehicles/ev5/specification/,Standard 2WD 18 inch certified range
+DOLPHIN_PRICE,BYD Korea,DOLPHIN price,https://www.bydauto.kr/car/byd-dolphin,Live Active trim price
+DOLPHIN_SPEC,BYD Korea,DOLPHIN launch 2026,https://www.bydauto.kr/brand/news-view/103,Active certified range as of launch
+BYD_SHOW,BYD Korea,December 2026 event at 38 showrooms,https://www.bydauto.kr/brand/news-view/209,OEM announced number of event sites not an independently audited active dealer count
+BYD_SERVICE,BYD Korea,Cheonan service network expansion 2026-12-28,https://www.bydauto.kr/brand/news-view/218,22 passenger service network locations at announcement
+IONIQ_SPEC,Hyundai Korea,2027 IONIQ 5 technical specification,https://stg-www.hyundai.com/contents/repn-car/catalog/spec/ioniq5-27my-spec.pdf#page=1,Standard 2WD 19 inch government certified combined range

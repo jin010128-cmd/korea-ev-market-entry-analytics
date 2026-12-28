@@ -1,0 +1,9 @@
+metric,value,unit,population,interpretation,source_id
+Survey unique respondents,4866,people,Licensed adult online/mobile survey; 2026-08-17 to 09-10,External survey not own sample; overlapping strata,SURVEY1
+EV purchase intent within 5 years,49,percent,EV nonowners,Intent not behavior or probability of entrant purchase,SURVEY1
+40s age group,41,percent,Imported EV buyers with new car purchase in last 5 years,Customer profile not all import registrations,SURVEY2
+Household income 6 to under 10 million KRW monthly,39.4,percent,Imported EV buyers with new car purchase in last 5 years,Income distribution not purchase conversion,SURVEY2
+Household income 10 million KRW or more monthly,32.6,percent,Imported EV buyers with new car purchase in last 5 years,Income distribution not purchase conversion,SURVEY2
+Delivery waiting inconvenience imported,38,percent,Imported EV buyers with new car purchase in last 5 years,Operational hypothesis: stock transparency,SURVEY2
+Online purchase inconvenience imported,25,percent,Imported EV buyers with new car purchase in last 5 years,Operational hypothesis: hybrid online and test-drive path,SURVEY2
+Repurchase intention,79,percent,Imported EV buyers with new car purchase in last 3 years,Not measured for new entrant,SURVEY2

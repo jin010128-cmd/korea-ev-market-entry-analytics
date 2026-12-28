@@ -1,0 +1,2994 @@
+{
+  "aggregate": {
+    "ytd_total": 343871,
+    "ytd_prior_total": 278769,
+    "ytd_bev": 165868,
+    "ytd_bev_share": 0.48235530184284225,
+    "ytd_tesla": 111019,
+    "ytd_byd": 23093,
+    "ytd_zeekr": 485,
+    "seoul_gyeonggi_private_share": 0.49783764842602984,
+    "fy26_annualized_import_bev": 180946.9090909091,
+    "nov_bev_yoy": 0.7534628613925816,
+    "nov_import_yoy": 0.12494464693258855,
+    "national_bev_2025_yoy": 0.504113728078831,
+    "national_2025_import_contribution": 0.5656605199924404,
+    "base_margin": 0.13913043478260878,
+    "base_unit_contribution_max_cost": 28.479803364951877
+  },
+  "national": [
+    {
+      "period": "2021",
+      "months": 12,
+      "all_new": 1743212,
+      "domestic_all": 1429384,
+      "imported_all": 313828,
+      "bev_new": 100439,
+      "domestic_bev": 74462,
+      "imported_bev": 25977,
+      "passenger_bev_import_share_pct": 35.5,
+      "source_id": "NABO",
+      "bev_penetration": 0.057617203185843145,
+      "bev_import_share": 0.25863459413176154,
+      "bev_yoy": null
+    },
+    {
+      "period": "2022",
+      "months": 12,
+      "all_new": 1692145,
+      "domestic_all": 1376769,
+      "imported_all": 315376,
+      "bev_new": 164519,
+      "domestic_bev": 123432,
+      "imported_bev": 41087,
+      "passenger_bev_import_share_pct": 31.0,
+      "source_id": "NABO",
+      "bev_penetration": 0.09722511959672486,
+      "bev_import_share": 0.249740151593433,
+      "bev_yoy": 0.6379991835840659
+    },
+    {
+      "period": "2023",
+      "months": 12,
+      "all_new": 1759561,
+      "domestic_all": 1457799,
+      "imported_all": 301762,
+      "bev_new": 162625,
+      "domestic_bev": 115165,
+      "imported_bev": 47460,
+      "passenger_bev_import_share_pct": 37.3,
+      "source_id": "NABO",
+      "bev_penetration": 0.09242362157379028,
+      "bev_import_share": 0.29183704842428904,
+      "bev_yoy": -0.011512348117846516
+    },
+    {
+      "period": "2024",
+      "months": 12,
+      "all_new": 1645998,
+      "domestic_all": 1352187,
+      "imported_all": 293811,
+      "bev_new": 146947,
+      "domestic_bev": 93903,
+      "imported_bev": 53044,
+      "passenger_bev_import_share_pct": 40.4,
+      "source_id": "NABO",
+      "bev_penetration": 0.08927532111217631,
+      "bev_import_share": 0.36097368438960986,
+      "bev_yoy": -0.09640584166026134
+    },
+    {
+      "period": "2025",
+      "months": 12,
+      "all_new": 1695353,
+      "domestic_all": 1360071,
+      "imported_all": 335282,
+      "bev_new": 221025,
+      "domestic_bev": 126078,
+      "imported_bev": 94947,
+      "passenger_bev_import_share_pct": 48.2,
+      "source_id": "NABO",
+      "bev_penetration": 0.13037107906141082,
+      "bev_import_share": 0.4295758398371225,
+      "bev_yoy": 0.504113728078831
+    },
+    {
+      "period": "2026-H1",
+      "months": 6,
+      "all_new": 857404,
+      "domestic_all": 660038,
+      "imported_all": 197366,
+      "bev_new": 199019,
+      "domestic_bev": 114084,
+      "imported_bev": 84935,
+      "passenger_bev_import_share_pct": 48.8,
+      "source_id": "NABO",
+      "bev_penetration": 0.2321181146810605,
+      "bev_import_share": 0.4267682985041629,
+      "bev_yoy": null
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2026-01",
+      "total": 20960,
+      "bev": 4430,
+      "hybrid": 13949,
+      "gasoline": 2441,
+      "diesel": 140,
+      "tesla": 1966,
+      "byd": 1347,
+      "zeekr": 0,
+      "private": 12200,
+      "business": 8760,
+      "gyeonggi_private": 3711,
+      "seoul_private": 2464,
+      "prior_year_total": 15229,
+      "source_id": "K26M01",
+      "bev_share": 0.21135496183206107,
+      "total_yoy": 0.37632149189047204,
+      "bev_mom": null,
+      "private_share": 0.5820610687022901,
+      "seoul_gyeonggi_share_private": 0.5061475409836066,
+      "tesla_share_all_import": 0.09379770992366412,
+      "byd_share_all_import": 0.06426526717557252,
+      "selected_chinese_brand_share_all_import": 0.06426526717557252
+    },
+    {
+      "month": "2026-02",
+      "total": 27190,
+      "bev": 10819,
+      "hybrid": 13721,
+      "gasoline": 2484,
+      "diesel": 166,
+      "tesla": 7868,
+      "byd": 957,
+      "zeekr": 0,
+      "private": 18317,
+      "business": 8873,
+      "gyeonggi_private": 5636,
+      "seoul_private": 3606,
+      "prior_year_total": 20199,
+      "source_id": "K26M02",
+      "bev_share": 0.39790364104450165,
+      "total_yoy": 0.34610624288331104,
+      "bev_mom": 1.442212189616253,
+      "private_share": 0.6736667892607576,
+      "seoul_gyeonggi_share_private": 0.5045586067587488,
+      "tesla_share_all_import": 0.2893710923133505,
+      "byd_share_all_import": 0.03519676351599853,
+      "selected_chinese_brand_share_all_import": 0.03519676351599853
+    },
+    {
+      "month": "2026-03",
+      "total": 33970,
+      "bev": 16249,
+      "hybrid": 14585,
+      "gasoline": 2956,
+      "diesel": 180,
+      "tesla": 11130,
+      "byd": 1664,
+      "zeekr": 0,
+      "private": 23631,
+      "business": 10339,
+      "gyeonggi_private": 8294,
+      "seoul_private": 3661,
+      "prior_year_total": 25229,
+      "source_id": "K26M03",
+      "bev_share": 0.4783338239623197,
+      "total_yoy": 0.3464663680684925,
+      "bev_mom": 0.5018948146778814,
+      "private_share": 0.6956432146011187,
+      "seoul_gyeonggi_share_private": 0.5059032626634505,
+      "tesla_share_all_import": 0.3276420370915514,
+      "byd_share_all_import": 0.04898439799823374,
+      "selected_chinese_brand_share_all_import": 0.04898439799823374
+    },
+    {
+      "month": "2026-04",
+      "total": 33993,
+      "bev": 18319,
+      "hybrid": 12777,
+      "gasoline": 2734,
+      "diesel": 163,
+      "tesla": 13190,
+      "byd": 2023,
+      "zeekr": 0,
+      "private": 22089,
+      "business": 11904,
+      "gyeonggi_private": 7427,
+      "seoul_private": 4075,
+      "prior_year_total": 21495,
+      "source_id": "K26M04",
+      "bev_share": 0.5389050686906127,
+      "total_yoy": 0.581437543614794,
+      "bev_mom": 0.1273924549203027,
+      "private_share": 0.6498102550525108,
+      "seoul_gyeonggi_share_private": 0.5207116664403096,
+      "tesla_share_all_import": 0.38802106316006235,
+      "byd_share_all_import": 0.05951225252257818,
+      "selected_chinese_brand_share_all_import": 0.05951225252257818
+    },
+    {
+      "month": "2026-05",
+      "total": 29860,
+      "bev": 14520,
+      "hybrid": 12071,
+      "gasoline": 3092,
+      "diesel": 177,
+      "tesla": 10866,
+      "byd": 1032,
+      "zeekr": 0,
+      "private": 19962,
+      "business": 9898,
+      "gyeonggi_private": 6603,
+      "seoul_private": 4039,
+      "prior_year_total": 28189,
+      "source_id": "K26M05",
+      "bev_share": 0.48626925653047554,
+      "total_yoy": 0.05927844194543974,
+      "bev_mom": -0.20738031551940606,
+      "private_share": 0.6685197588747488,
+      "seoul_gyeonggi_share_private": 0.5331129145376214,
+      "tesla_share_all_import": 0.3638981915606162,
+      "byd_share_all_import": 0.034561286001339585,
+      "selected_chinese_brand_share_all_import": 0.034561286001339585
+    },
+    {
+      "month": "2026-06",
+      "total": 38059,
+      "bev": 19453,
+      "hybrid": 15125,
+      "gasoline": 3211,
+      "diesel": 270,
+      "tesla": 11119,
+      "byd": 4652,
+      "zeekr": 0,
+      "private": 27110,
+      "business": 10949,
+      "gyeonggi_private": 9050,
+      "seoul_private": 4454,
+      "prior_year_total": 27779,
+      "source_id": "K26M06",
+      "bev_share": 0.5111274599963215,
+      "total_yoy": 0.3700637171964434,
+      "bev_mom": 0.33973829201101924,
+      "private_share": 0.7123150897291048,
+      "seoul_gyeonggi_share_private": 0.4981187753596459,
+      "tesla_share_all_import": 0.29215165926587666,
+      "byd_share_all_import": 0.12223127249796369,
+      "selected_chinese_brand_share_all_import": 0.12223127249796369
+    },
+    {
+      "month": "2026-07",
+      "total": 30976,
+      "bev": 15428,
+      "hybrid": 12840,
+      "gasoline": 2514,
+      "diesel": 194,
+      "tesla": 10237,
+      "byd": 2846,
+      "zeekr": 0,
+      "private": 20636,
+      "business": 10340,
+      "gyeonggi_private": 6708,
+      "seoul_private": 2828,
+      "prior_year_total": 27090,
+      "source_id": "K26M07",
+      "bev_share": 0.4980630165289256,
+      "total_yoy": 0.14344776670358073,
+      "bev_mom": -0.20690896005757464,
+      "private_share": 0.6661931818181818,
+      "seoul_gyeonggi_share_private": 0.4621050591199845,
+      "tesla_share_all_import": 0.3304816632231405,
+      "byd_share_all_import": 0.0918775826446281,
+      "selected_chinese_brand_share_all_import": 0.0918775826446281
+    },
+    {
+      "month": "2026-08",
+      "total": 29817,
+      "bev": 15183,
+      "hybrid": 11923,
+      "gasoline": 2540,
+      "diesel": 171,
+      "tesla": 10400,
+      "byd": 3002,
+      "zeekr": 0,
+      "private": 17763,
+      "business": 12054,
+      "gyeonggi_private": 5186,
+      "seoul_private": 3717,
+      "prior_year_total": 27304,
+      "source_id": "K26M08",
+      "bev_share": 0.5092061575611229,
+      "total_yoy": 0.09203779665983003,
+      "bev_mom": -0.01588021778584392,
+      "private_share": 0.5957339772612938,
+      "seoul_gyeonggi_share_private": 0.5012103811293137,
+      "tesla_share_all_import": 0.34879431196968175,
+      "byd_share_all_import": 0.10068081966663313,
+      "selected_chinese_brand_share_all_import": 0.10068081966663313
+    },
+    {
+      "month": "2026-09",
+      "total": 34904,
+      "bev": 18181,
+      "hybrid": 13620,
+      "gasoline": 2857,
+      "diesel": 246,
+      "tesla": 12372,
+      "byd": 2614,
+      "zeekr": 49,
+      "private": 23303,
+      "business": 11601,
+      "gyeonggi_private": 7282,
+      "seoul_private": 4178,
+      "prior_year_total": 32834,
+      "source_id": "K26M09",
+      "bev_share": 0.5208858583543433,
+      "total_yoy": 0.0630444051897423,
+      "bev_mom": 0.19745768293486132,
+      "private_share": 0.6676312170524868,
+      "seoul_gyeonggi_share_private": 0.49178217396901686,
+      "tesla_share_all_import": 0.3544579417831767,
+      "byd_share_all_import": 0.07489112995645199,
+      "selected_chinese_brand_share_all_import": 0.0762949805179922
+    },
+    {
+      "month": "2026-10",
+      "total": 31117,
+      "bev": 14424,
+      "hybrid": 14272,
+      "gasoline": 2130,
+      "diesel": 291,
+      "tesla": 9165,
+      "byd": 1594,
+      "zeekr": 129,
+      "private": 20387,
+      "business": 10730,
+      "gyeonggi_private": 5708,
+      "seoul_private": 3812,
+      "prior_year_total": 24064,
+      "source_id": "K26M10",
+      "bev_share": 0.4635408297715075,
+      "total_yoy": 0.2930934175531914,
+      "bev_mom": -0.2066442989934547,
+      "private_share": 0.6551724137931034,
+      "seoul_gyeonggi_share_private": 0.46696424191886987,
+      "tesla_share_all_import": 0.2945335347237844,
+      "byd_share_all_import": 0.051226017932319956,
+      "selected_chinese_brand_share_all_import": 0.05537166179258926
+    },
+    {
+      "month": "2026-11",
+      "total": 33025,
+      "bev": 18862,
+      "hybrid": 11435,
+      "gasoline": 2351,
+      "diesel": 377,
+      "tesla": 12706,
+      "byd": 1362,
+      "zeekr": 307,
+      "private": 20051,
+      "business": 12974,
+      "gyeonggi_private": 6343,
+      "seoul_private": 3455,
+      "prior_year_total": 29357,
+      "source_id": "K26M11",
+      "bev_share": 0.5711430734292203,
+      "total_yoy": 0.12494464693258855,
+      "bev_mom": 0.30768164170826395,
+      "private_share": 0.6071461014383043,
+      "seoul_gyeonggi_share_private": 0.4886539324721959,
+      "tesla_share_all_import": 0.3847388342165026,
+      "byd_share_all_import": 0.041241483724451175,
+      "selected_chinese_brand_share_all_import": 0.050537471612414835
+    }
+  ],
+  "benchmarks": [
+    {
+      "brand": "BYD",
+      "model": "ATTO 3",
+      "trim": "Plus",
+      "segment": "compact SUV",
+      "price_mkrw": 34.9,
+      "range_km": 321,
+      "battery_kwh": 60.48,
+      "price_source_id": "ATTO_PRICE",
+      "spec_source_id": "ATTO_SPEC",
+      "as_of": "2026-12-28",
+      "notes": "Price live snapshot; catalog published earlier; confirm unchanged homologation"
+    },
+    {
+      "brand": "Kia",
+      "model": "EV3",
+      "trim": "Air Standard 17in",
+      "segment": "compact SUV",
+      "price_mkrw": 39.95,
+      "range_km": 350,
+      "battery_kwh": 58.3,
+      "price_source_id": "EV3_PRICE",
+      "spec_source_id": "EV3_SPEC",
+      "as_of": "2026-12-28",
+      "notes": "Tax benefit applied; no purchase subsidy"
+    },
+    {
+      "brand": "BYD",
+      "model": "SEALION 7",
+      "trim": "Base",
+      "segment": "mid-size SUV",
+      "price_mkrw": 44.9,
+      "range_km": 398,
+      "battery_kwh": 82,
+      "price_source_id": "SEAL_PRICE",
+      "spec_source_id": "SEAL_SPEC",
+      "as_of": "2026-12-28",
+      "notes": "Price live snapshot; 2025 launch trim specification; reconfirm homologation"
+    },
+    {
+      "brand": "Hyundai",
+      "model": "IONIQ 5",
+      "trim": "E-Value+ Standard",
+      "segment": "mid-size SUV",
+      "price_mkrw": 47.35,
+      "range_km": 368,
+      "battery_kwh": 63,
+      "price_source_id": "IONIQ_PRICE",
+      "spec_source_id": "IONIQ_SPEC",
+      "as_of": "2026-12-01",
+      "notes": "2027 standard 2WD 19 inch; price after tax benefits; no subsidy"
+    },
+    {
+      "brand": "Tesla",
+      "model": "Model Y",
+      "trim": "Premium RWD",
+      "segment": "mid-size SUV",
+      "price_mkrw": 49.99,
+      "range_km": 400,
+      "battery_kwh": null,
+      "price_source_id": "TESLA_PRICE",
+      "spec_source_id": "TESLA_SPEC",
+      "as_of": "2026-12-28",
+      "notes": "Price incl VAT excl extra taxes and fees; certified combined range; battery kWh unavailable"
+    },
+    {
+      "brand": "Kia",
+      "model": "EV5",
+      "trim": "Air Standard 2WD 18in",
+      "segment": "compact family SUV",
+      "price_mkrw": 41.83,
+      "range_km": 351,
+      "battery_kwh": 60.3,
+      "price_source_id": "EV5_PRICE",
+      "spec_source_id": "EV5_SPEC",
+      "as_of": "2026-12-01",
+      "notes": "Current certified range; older launch estimate not used"
+    },
+    {
+      "brand": "BYD",
+      "model": "DOLPHIN",
+      "trim": "Active",
+      "segment": "small hatchback",
+      "price_mkrw": 29.2,
+      "range_km": 354,
+      "battery_kwh": null,
+      "price_source_id": "DOLPHIN_PRICE",
+      "spec_source_id": "DOLPHIN_SPEC",
+      "as_of": "2026-12-29",
+      "notes": "Active trim price and launch certified combined range; battery kWh unverified"
+    }
+  ],
+  "customer": [
+    {
+      "metric": "Survey unique respondents",
+      "value": 4866,
+      "unit": "people",
+      "population": "Licensed adult online/mobile survey; 2026-08-17 to 09-10",
+      "interpretation": "External survey not own sample; overlapping strata",
+      "source_id": "SURVEY1"
+    },
+    {
+      "metric": "EV purchase intent within 5 years",
+      "value": 49,
+      "unit": "percent",
+      "population": "EV nonowners",
+      "interpretation": "Intent not behavior or probability of entrant purchase",
+      "source_id": "SURVEY1"
+    },
+    {
+      "metric": "40s age group",
+      "value": 41,
+      "unit": "percent",
+      "population": "Imported EV buyers with new car purchase in last 5 years",
+      "interpretation": "Customer profile not all import registrations",
+      "source_id": "SURVEY2"
+    },
+    {
+      "metric": "Household income 6 to under 10 million KRW monthly",
+      "value": 39.4,
+      "unit": "percent",
+      "population": "Imported EV buyers with new car purchase in last 5 years",
+      "interpretation": "Income distribution not purchase conversion",
+      "source_id": "SURVEY2"
+    },
+    {
+      "metric": "Household income 10 million KRW or more monthly",
+      "value": 32.6,
+      "unit": "percent",
+      "population": "Imported EV buyers with new car purchase in last 5 years",
+      "interpretation": "Income distribution not purchase conversion",
+      "source_id": "SURVEY2"
+    },
+    {
+      "metric": "Delivery waiting inconvenience imported",
+      "value": 38,
+      "unit": "percent",
+      "population": "Imported EV buyers with new car purchase in last 5 years",
+      "interpretation": "Operational hypothesis: stock transparency",
+      "source_id": "SURVEY2"
+    },
+    {
+      "metric": "Online purchase inconvenience imported",
+      "value": 25,
+      "unit": "percent",
+      "population": "Imported EV buyers with new car purchase in last 5 years",
+      "interpretation": "Operational hypothesis: hybrid online and test-drive path",
+      "source_id": "SURVEY2"
+    },
+    {
+      "metric": "Repurchase intention",
+      "value": 79,
+      "unit": "percent",
+      "population": "Imported EV buyers with new car purchase in last 3 years",
+      "interpretation": "Not measured for new entrant",
+      "source_id": "SURVEY2"
+    }
+  ],
+  "sources": [
+    {
+      "id": "NABO",
+      "publisher": "NABO",
+      "title": "2026 eco-friendly vehicle transition and subsidy policy assessment (table p38)",
+      "url": "https://www.nabo.go.kr/board/file/down.do?fid=33319731#page=38",
+      "scope": "National new registrations all vehicle types excludes revived registration; 2021-2026 H1"
+    },
+    {
+      "id": "K25FY",
+      "publisher": "KAIDA",
+      "title": "2025 annual imported passenger new registrations",
+      "url": "https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=58658&bbsType=kaida&boardSeq=15",
+      "scope": "Member passenger registration all fuel types and fuel totals"
+    },
+    {
+      "id": "K25M11",
+      "publisher": "KAIDA",
+      "title": "November 2025 imported passenger new registrations",
+      "url": "https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=58590&bbsType=kaida&boardSeq=15",
+      "scope": "November comparison"
+    },
+    {
+      "id": "K26M01",
+      "publisher": "KAIDA",
+      "title": "January 2026 imported passenger new registrations",
+      "url": "https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=58741&bbsType=kaida&boardSeq=15",
+      "scope": "Monthly"
+    },
+    {
+      "id": "K26M02",
+      "publisher": "KAIDA",
+      "title": "February 2026 imported passenger new registrations",
+      "url": "https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=58816&bbsType=kaida&boardSeq=15",
+      "scope": "Monthly"
+    },
+    {
+      "id": "K26M03",
+      "publisher": "KAIDA",
+      "title": "March 2026 imported passenger new registrations",
+      "url": "https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=58923&bbsType=kaida&boardSeq=15",
+      "scope": "Monthly"
+    },
+    {
+      "id": "K26M04",
+      "publisher": "KAIDA",
+      "title": "April 2026 imported passenger new registrations",
+      "url": "https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=59030&bbsType=kaida&boardSeq=15",
+      "scope": "Monthly"
+    },
+    {
+      "id": "K26M05",
+      "publisher": "Hankyung (KAIDA release)",
+      "title": "May 2026 imported passenger new registrations",
+      "url": "https://www.hankyung.com/article/202606046583P",
+      "scope": "Republished KAIDA press release; cross-check Mobilitypost"
+    },
+    {
+      "id": "K26M06",
+      "publisher": "KAIDA",
+      "title": "June 2026 imported passenger new registrations",
+      "url": "https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=59202&bbsType=kaida&boardSeq=15",
+      "scope": "Monthly"
+    },
+    {
+      "id": "K26M07",
+      "publisher": "KAIDA",
+      "title": "July 2026 imported passenger new registrations",
+      "url": "https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=59313&bbsType=kaida&boardSeq=15",
+      "scope": "Monthly"
+    },
+    {
+      "id": "K26M08",
+      "publisher": "KAIDA",
+      "title": "August 2026 imported passenger new registrations",
+      "url": "https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=59393&bbsType=kaida&boardSeq=15",
+      "scope": "Monthly"
+    },
+    {
+      "id": "K26M09",
+      "publisher": "KAIDA",
+      "title": "September 2026 imported passenger new registrations",
+      "url": "https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=59485&bbsType=kaida&boardSeq=15",
+      "scope": "Monthly"
+    },
+    {
+      "id": "K26M10",
+      "publisher": "KAIDA",
+      "title": "October 2026 imported passenger new registrations",
+      "url": "https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=59622&bbsType=kaida&boardSeq=15",
+      "scope": "Monthly"
+    },
+    {
+      "id": "K26M11",
+      "publisher": "KAIDA",
+      "title": "November 2026 imported passenger new registrations",
+      "url": "https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=59759&bbsType=kaida&boardSeq=15",
+      "scope": "Monthly and 11-month YTD totals"
+    },
+    {
+      "id": "KAIDA_SCOPE",
+      "publisher": "KAIDA",
+      "title": "Statistics methodology",
+      "url": "https://www.kaida.co.kr/ko/statistics/analysisStatistics.do?programId=515",
+      "scope": "Member passenger car registrations excludes grey imports used and commercial vehicles"
+    },
+    {
+      "id": "KAIDA_OWNER",
+      "publisher": "KAIDA",
+      "title": "Registration classification",
+      "url": "https://www.kaida.co.kr/ko/statistics/NewRegistList.do",
+      "scope": "Legal-owner type not end user; corporate includes leasing and rental"
+    },
+    {
+      "id": "ATTO_PRICE",
+      "publisher": "BYD Korea",
+      "title": "ATTO 3 Plus model pricing",
+      "url": "https://www.bydauto.kr/car/byd-atto3",
+      "scope": "Live price"
+    },
+    {
+      "id": "ATTO_SPEC",
+      "publisher": "BYD Korea",
+      "title": "ATTO 3 catalog",
+      "url": "https://www.bydauto.kr/static/file/BYD_ATTO_3_Catalog.pdf#page=6",
+      "scope": "2026 catalog combined certified range"
+    },
+    {
+      "id": "EV3_PRICE",
+      "publisher": "Kia Korea",
+      "title": "EV3 price",
+      "url": "https://www.kia.com/kr/vehicles/ev3/price",
+      "scope": "Standard Air price"
+    },
+    {
+      "id": "EV3_SPEC",
+      "publisher": "Kia Korea",
+      "title": "EV3 specification",
+      "url": "https://www.kia.com/kr/vehicles/ev3/specification/",
+      "scope": "Korean government combined range"
+    },
+    {
+      "id": "SEAL_PRICE",
+      "publisher": "BYD Korea",
+      "title": "SEALION 7 prices",
+      "url": "https://www.bydauto.kr/car/byd-sealion7",
+      "scope": "Live price"
+    },
+    {
+      "id": "SEAL_SPEC",
+      "publisher": "BYD Korea",
+      "title": "SEALION 7 launch 2025-09-08",
+      "url": "https://www.bydauto.kr/brand/news-view/46",
+      "scope": "Korean combined range and battery"
+    },
+    {
+      "id": "IONIQ_PRICE",
+      "publisher": "Hyundai Korea",
+      "title": "IONIQ 5 price 2026-12-01",
+      "url": "https://www.hyundai.com/kr/ko/e/vehicles/ioniq5/price",
+      "scope": "Standard exact price and battery"
+    },
+    {
+      "id": "TESLA_PRICE",
+      "publisher": "Tesla Korea",
+      "title": "Model Y order price",
+      "url": "https://www.tesla.com/ko_kr/modely/design?group=COMPARE_MODELY_CARD&modal=comparefeatures",
+      "scope": "Premium RWD price including VAT"
+    },
+    {
+      "id": "TESLA_SPEC",
+      "publisher": "Tesla Korea",
+      "title": "Korean certified range",
+      "url": "https://www.tesla.com/ko_KR/support/range-calculator-ref",
+      "scope": "Premium RWD under Model Y"
+    },
+    {
+      "id": "SURVEY1",
+      "publisher": "KAIDA x ConsumerInsight",
+      "title": "2026 EV market survey part 1 2026-11-24",
+      "url": "https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=59705&bbsType=kaida&boardSeq=15",
+      "scope": "External survey sample and intent"
+    },
+    {
+      "id": "SURVEY2",
+      "publisher": "KAIDA x ConsumerInsight",
+      "title": "2026 EV market survey part 2 2026-12-15",
+      "url": "https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=59802&bbsType=kaida&boardSeq=15",
+      "scope": "Imported EV buyers profiles and UX"
+    },
+    {
+      "id": "POLICY",
+      "publisher": "EV portal",
+      "title": "Subsidy eligibility and application",
+      "url": "https://ev.or.kr/nportal/buySupprt/initSubsiGuideAction.do",
+      "scope": "2026 price coefficient; certification and local conditions"
+    },
+    {
+      "id": "POLICY27",
+      "publisher": "MCEE",
+      "title": "2026 subsidy reform announcement and anticipated 2027 changes",
+      "url": "https://www.mcee.go.kr/home/web/board/read.do?boardId=1832380&boardMasterId=939&menuId=10598",
+      "scope": "2027 thresholds announced; verify final regulation before launch"
+    },
+    {
+      "id": "VAT",
+      "publisher": "Invest KOREA",
+      "title": "National tax",
+      "url": "https://www.investkorea.org/ik-en/cntnts/i-389/web.do",
+      "scope": "Domestic VAT 10 percent"
+    },
+    {
+      "id": "K25M01",
+      "publisher": "KAIDA",
+      "title": "January 2025 imported passenger new registrations",
+      "url": "https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=57579&bbsType=kaida&boardSeq=15",
+      "scope": "Monthly"
+    },
+    {
+      "id": "K25M02",
+      "publisher": "KAIDA",
+      "title": "February 2025 imported passenger new registrations",
+      "url": "https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=57670&bbsType=kaida&boardSeq=15",
+      "scope": "Fuel table 3757 reconciles volume; displacement paragraph inconsistent"
+    },
+    {
+      "id": "K25M03",
+      "publisher": "KAIDA",
+      "title": "March 2025 imported passenger new registrations",
+      "url": "https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=57765&bbsType=kaida&boardSeq=15",
+      "scope": "Monthly"
+    },
+    {
+      "id": "K25M04",
+      "publisher": "KAIDA",
+      "title": "April 2025 imported passenger new registrations",
+      "url": "https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=57880&bbsType=kaida&boardSeq=15",
+      "scope": "Monthly"
+    },
+    {
+      "id": "K25M05",
+      "publisher": "KAIDA",
+      "title": "May 2025 imported passenger new registrations",
+      "url": "https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=57969&bbsType=kaida&boardSeq=15",
+      "scope": "Monthly"
+    },
+    {
+      "id": "K25M06",
+      "publisher": "KAIDA",
+      "title": "June 2025 imported passenger new registrations",
+      "url": "https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=58050&bbsType=kaida&boardSeq=15",
+      "scope": "Monthly"
+    },
+    {
+      "id": "K25M07",
+      "publisher": "KAIDA",
+      "title": "July 2025 imported passenger new registrations",
+      "url": "https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=58158&bbsType=kaida&boardSeq=15",
+      "scope": "Monthly"
+    },
+    {
+      "id": "K25M08",
+      "publisher": "KAIDA",
+      "title": "August 2025 imported passenger new registrations",
+      "url": "https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=58254&bbsType=kaida&boardSeq=15",
+      "scope": "Monthly"
+    },
+    {
+      "id": "K25M09",
+      "publisher": "KAIDA",
+      "title": "September 2025 imported passenger new registrations",
+      "url": "https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=58380&bbsType=kaida&boardSeq=15",
+      "scope": "Monthly"
+    },
+    {
+      "id": "K25M10",
+      "publisher": "KAIDA",
+      "title": "October 2025 imported passenger new registrations",
+      "url": "https://www.kaida.co.kr/ko/kaida/bbsView.do?articleSeq=58473&bbsType=kaida&boardSeq=15",
+      "scope": "Monthly"
+    },
+    {
+      "id": "EV5_PRICE",
+      "publisher": "Kia Korea",
+      "title": "EV5 price 2026-12-01",
+      "url": "https://www.kia.com/kr/vehicles/ev5/price/",
+      "scope": "Air Standard after eco-tax benefit"
+    },
+    {
+      "id": "EV5_SPEC",
+      "publisher": "Kia Korea",
+      "title": "EV5 specification",
+      "url": "https://www.kia.com/kr/vehicles/ev5/specification/",
+      "scope": "Standard 2WD 18 inch certified range"
+    },
+    {
+      "id": "DOLPHIN_PRICE",
+      "publisher": "BYD Korea",
+      "title": "DOLPHIN price",
+      "url": "https://www.bydauto.kr/car/byd-dolphin",
+      "scope": "Live Active trim price"
+    },
+    {
+      "id": "DOLPHIN_SPEC",
+      "publisher": "BYD Korea",
+      "title": "DOLPHIN launch 2026",
+      "url": "https://www.bydauto.kr/brand/news-view/103",
+      "scope": "Active certified range as of launch"
+    },
+    {
+      "id": "BYD_SHOW",
+      "publisher": "BYD Korea",
+      "title": "December 2026 event at 38 showrooms",
+      "url": "https://www.bydauto.kr/brand/news-view/209",
+      "scope": "OEM announced number of event sites not an independently audited active dealer count"
+    },
+    {
+      "id": "BYD_SERVICE",
+      "publisher": "BYD Korea",
+      "title": "Cheonan service network expansion 2026-12-28",
+      "url": "https://www.bydauto.kr/brand/news-view/218",
+      "scope": "22 passenger service network locations at announcement"
+    },
+    {
+      "id": "IONIQ_SPEC",
+      "publisher": "Hyundai Korea",
+      "title": "2027 IONIQ 5 technical specification",
+      "url": "https://stg-www.hyundai.com/contents/repn-car/catalog/spec/ioniq5-27my-spec.pdf#page=1",
+      "scope": "Standard 2WD 19 inch government certified combined range"
+    }
+  ],
+  "checks": [
+    {
+      "check_name": "national_unique_period",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "national_all_partition",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "national_bev_partition",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "national_bev_subset",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "monthly_unique_period",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "monthly_fuel_partition",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "monthly_owner_partition",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "monthly_selected_brand_subset",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "monthly_region_subset",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "monthly_nonnegative",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "monthly_reported_ytd",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "prior_reported_ytd",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "national_source_fk",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "monthly_source_fk",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "benchmark_source_fk",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "benchmark_positive_price",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "survey_source_fk",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "month_coverage_jan_to_nov",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "2025_unique_contiguous_months",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "2025_fuel_partition",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "2025_fuel_nonnegative",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "2025_source_fk",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "2025_annual_reconciliation",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "2025_monthly_yoy_denominator",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "2025_december_provenance",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "ops_budget_matches_base",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "ops_funnel_nonincreasing",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "ops_inventory_reconciliation",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "ops_profit_bridge",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "ops_all_records_labeled_simulated",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "channel_evidence_source_fk",
+      "failures": 0,
+      "status": "PASS"
+    }
+  ],
+  "bridges": [
+    {
+      "comparison": "National annual 2024 to 2025",
+      "base_bev": 146947,
+      "new_bev": 221025,
+      "delta": 74078,
+      "volume_effect": 5420.324040283696,
+      "penetration_effect": 68657.67595971633
+    },
+    {
+      "comparison": "KAIDA Nov 2025 to Nov 2026",
+      "base_bev": 10757,
+      "new_bev": 18862,
+      "delta": 8105,
+      "volume_effect": 1719.491180196117,
+      "penetration_effect": 6385.508819803885
+    },
+    {
+      "comparison": "KAIDA Jan-Nov 2025 vs Jan-Nov 2026",
+      "base_bev": 84045,
+      "new_bev": 165868,
+      "delta": 81823,
+      "volume_effect": 25514.823968925877,
+      "penetration_effect": 56308.17603107414
+    }
+  ],
+  "brand_bridge": [
+    {
+      "component": "tesla",
+      "october": 9165,
+      "november": 12706,
+      "delta": 3541
+    },
+    {
+      "component": "byd",
+      "october": 1594,
+      "november": 1362,
+      "delta": -232
+    },
+    {
+      "component": "zeekr",
+      "october": 129,
+      "november": 307,
+      "delta": 178
+    },
+    {
+      "component": "Other KAIDA member brands",
+      "october": 20229,
+      "november": 18650,
+      "delta": -1579
+    }
+  ],
+  "scores": [
+    {
+      "method": "trailing_3_mean",
+      "n": 6,
+      "mae": 2107.1111111111113,
+      "wape": 0.12452026146365808,
+      "december_forecast": 17155.666666666668,
+      "fy2026_estimate": 183023.66666666666
+    },
+    {
+      "method": "expanding_mean",
+      "n": 6,
+      "mae": 2901.201388888889,
+      "wape": 0.17144722629870027,
+      "december_forecast": 15078.90909090909,
+      "fy2026_estimate": 180946.9090909091
+    },
+    {
+      "method": "last_month",
+      "n": 6,
+      "mae": 3399.3333333333335,
+      "wape": 0.20088445893372467,
+      "december_forecast": 18862,
+      "fy2026_estimate": 184730
+    }
+  ],
+  "raw_scenarios": [
+    {
+      "scenario": "Downside",
+      "market_growth_2027": -0.1,
+      "segment_fraction": 0.2,
+      "attainable_share": 0.012,
+      "outlets": 4,
+      "units_per_outlet_month": 22,
+      "productive_months": 9,
+      "msrp_mkrw": 38.9,
+      "discount_mkrw": 1.5,
+      "landed_cost_mkrw": 27.5,
+      "channel_mkrw": 3.2,
+      "warranty_mkrw": 1.1,
+      "other_variable_mkrw": 1.0,
+      "fixed_launch_mkrw": 3200,
+      "consumer_subsidy_mkrw": 0
+    },
+    {
+      "scenario": "Base",
+      "market_growth_2027": 0.1,
+      "segment_fraction": 0.3,
+      "attainable_share": 0.022,
+      "outlets": 6,
+      "units_per_outlet_month": 24,
+      "productive_months": 10,
+      "msrp_mkrw": 39.9,
+      "discount_mkrw": 0.8,
+      "landed_cost_mkrw": 26.2,
+      "channel_mkrw": 2.7,
+      "warranty_mkrw": 0.9,
+      "other_variable_mkrw": 0.8,
+      "fixed_launch_mkrw": 3500,
+      "consumer_subsidy_mkrw": 3
+    },
+    {
+      "scenario": "Upside",
+      "market_growth_2027": 0.25,
+      "segment_fraction": 0.4,
+      "attainable_share": 0.03,
+      "outlets": 8,
+      "units_per_outlet_month": 30,
+      "productive_months": 11,
+      "msrp_mkrw": 40.9,
+      "discount_mkrw": 0.5,
+      "landed_cost_mkrw": 25.0,
+      "channel_mkrw": 2.4,
+      "warranty_mkrw": 0.7,
+      "other_variable_mkrw": 0.7,
+      "fixed_launch_mkrw": 4200,
+      "consumer_subsidy_mkrw": 5
+    }
+  ],
+  "scenarios": [
+    {
+      "scenario": "Downside",
+      "market_2027_import_bev": 162852,
+      "sam_units": 32570,
+      "demand_units": 390,
+      "channel_capacity_units": 792,
+      "som_units": 390,
+      "limiting_factor": "demand",
+      "net_revenue_per_unit_mkrw": 33.99999999999999,
+      "variable_cost_mkrw": 32.8,
+      "unit_contribution_mkrw": 1.1999999999999957,
+      "contribution_margin": 0.035294117647058705,
+      "net_revenue_mkrw": 13259.999999999996,
+      "total_contribution_mkrw": 467.99999999999835,
+      "operating_contribution_mkrw": -2732.000000000002,
+      "break_even_units": 2667,
+      "break_even_msrp_mkrw": 46.60564102564103,
+      "effective_price_mkrw": 37.4,
+      "inventory_proxy_mkrw": 1322.2602739726028,
+      "leads_required": 5244
+    },
+    {
+      "scenario": "Base",
+      "market_2027_import_bev": 199042,
+      "sam_units": 59712,
+      "demand_units": 1313,
+      "channel_capacity_units": 1440,
+      "som_units": 1313,
+      "limiting_factor": "demand",
+      "net_revenue_per_unit_mkrw": 35.54545454545455,
+      "variable_cost_mkrw": 30.599999999999998,
+      "unit_contribution_mkrw": 4.945454545454549,
+      "contribution_margin": 0.13913043478260878,
+      "net_revenue_mkrw": 46671.18181818182,
+      "total_contribution_mkrw": 6493.381818181822,
+      "operating_contribution_mkrw": 2993.3818181818224,
+      "break_even_units": 708,
+      "break_even_msrp_mkrw": 37.39221629855293,
+      "effective_price_mkrw": 36.1,
+      "inventory_proxy_mkrw": 4241.169863013699,
+      "leads_required": 17654
+    },
+    {
+      "scenario": "Upside",
+      "market_2027_import_bev": 226184,
+      "sam_units": 90473,
+      "demand_units": 2714,
+      "channel_capacity_units": 2640,
+      "som_units": 2640,
+      "limiting_factor": "channel",
+      "net_revenue_per_unit_mkrw": 36.72727272727272,
+      "variable_cost_mkrw": 28.8,
+      "unit_contribution_mkrw": 7.927272727272719,
+      "contribution_margin": 0.21584158415841564,
+      "net_revenue_mkrw": 96959.99999999999,
+      "total_contribution_mkrw": 20927.999999999978,
+      "operating_contribution_mkrw": 16727.999999999978,
+      "break_even_units": 530,
+      "break_even_msrp_mkrw": 33.93,
+      "effective_price_mkrw": 35.4,
+      "inventory_proxy_mkrw": 8136.986301369863,
+      "leads_required": 35496
+    }
+  ],
+  "sensitivity": [
+    {
+      "price_delta_mkrw": -3,
+      "landed_cost_change": -0.1,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 4.838181818181823,
+      "operating_contribution_mkrw": 2852.5327272727336,
+      "break_even_units": 724
+    },
+    {
+      "price_delta_mkrw": -3,
+      "landed_cost_change": -0.05,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 3.5281818181818245,
+      "operating_contribution_mkrw": 1132.5027272727357,
+      "break_even_units": 993
+    },
+    {
+      "price_delta_mkrw": -3,
+      "landed_cost_change": 0,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 2.2181818181818223,
+      "operating_contribution_mkrw": -587.5272727272672,
+      "break_even_units": 1578
+    },
+    {
+      "price_delta_mkrw": -3,
+      "landed_cost_change": 0.05,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 0.90818181818182,
+      "operating_contribution_mkrw": -2307.55727272727,
+      "break_even_units": 3854
+    },
+    {
+      "price_delta_mkrw": -3,
+      "landed_cost_change": 0.1,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": -0.40181818181817874,
+      "operating_contribution_mkrw": -4027.5872727272686,
+      "break_even_units": null
+    },
+    {
+      "price_delta_mkrw": -3,
+      "landed_cost_change": 0.15,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": -1.711818181818174,
+      "operating_contribution_mkrw": -5747.617272727262,
+      "break_even_units": null
+    },
+    {
+      "price_delta_mkrw": -2,
+      "landed_cost_change": -0.1,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 5.74727272727273,
+      "operating_contribution_mkrw": 4046.169090909094,
+      "break_even_units": 609
+    },
+    {
+      "price_delta_mkrw": -2,
+      "landed_cost_change": -0.05,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 4.437272727272731,
+      "operating_contribution_mkrw": 2326.139090909096,
+      "break_even_units": 789
+    },
+    {
+      "price_delta_mkrw": -2,
+      "landed_cost_change": 0,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 3.1272727272727288,
+      "operating_contribution_mkrw": 606.1090909090926,
+      "break_even_units": 1120
+    },
+    {
+      "price_delta_mkrw": -2,
+      "landed_cost_change": 0.05,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 1.8172727272727265,
+      "operating_contribution_mkrw": -1113.9209090909103,
+      "break_even_units": 1926
+    },
+    {
+      "price_delta_mkrw": -2,
+      "landed_cost_change": 0.1,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 0.5072727272727278,
+      "operating_contribution_mkrw": -2833.9509090909087,
+      "break_even_units": 6900
+    },
+    {
+      "price_delta_mkrw": -2,
+      "landed_cost_change": 0.15,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": -0.8027272727272674,
+      "operating_contribution_mkrw": -4553.980909090902,
+      "break_even_units": null
+    },
+    {
+      "price_delta_mkrw": -1,
+      "landed_cost_change": -0.1,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 6.656363636363636,
+      "operating_contribution_mkrw": 5239.805454545454,
+      "break_even_units": 526
+    },
+    {
+      "price_delta_mkrw": -1,
+      "landed_cost_change": -0.05,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 5.3463636363636375,
+      "operating_contribution_mkrw": 3519.7754545454563,
+      "break_even_units": 655
+    },
+    {
+      "price_delta_mkrw": -1,
+      "landed_cost_change": 0,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 4.036363636363635,
+      "operating_contribution_mkrw": 1799.745454545453,
+      "break_even_units": 868
+    },
+    {
+      "price_delta_mkrw": -1,
+      "landed_cost_change": 0.05,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 2.726363636363633,
+      "operating_contribution_mkrw": 79.71545454545003,
+      "break_even_units": 1284
+    },
+    {
+      "price_delta_mkrw": -1,
+      "landed_cost_change": 0.1,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 1.4163636363636343,
+      "operating_contribution_mkrw": -1640.3145454545481,
+      "break_even_units": 2472
+    },
+    {
+      "price_delta_mkrw": -1,
+      "landed_cost_change": 0.15,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 0.1063636363636391,
+      "operating_contribution_mkrw": -3360.3445454545417,
+      "break_even_units": 32906
+    },
+    {
+      "price_delta_mkrw": 0,
+      "landed_cost_change": -0.1,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 7.56545454545455,
+      "operating_contribution_mkrw": 6433.441818181824,
+      "break_even_units": 463
+    },
+    {
+      "price_delta_mkrw": 0,
+      "landed_cost_change": -0.05,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 6.255454545454551,
+      "operating_contribution_mkrw": 4713.411818181825,
+      "break_even_units": 560
+    },
+    {
+      "price_delta_mkrw": 0,
+      "landed_cost_change": 0,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 4.945454545454549,
+      "operating_contribution_mkrw": 2993.3818181818224,
+      "break_even_units": 708
+    },
+    {
+      "price_delta_mkrw": 0,
+      "landed_cost_change": 0.05,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 3.6354545454545466,
+      "operating_contribution_mkrw": 1273.35181818182,
+      "break_even_units": 963
+    },
+    {
+      "price_delta_mkrw": 0,
+      "landed_cost_change": 0.1,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 2.325454545454548,
+      "operating_contribution_mkrw": -446.6781818181785,
+      "break_even_units": 1506
+    },
+    {
+      "price_delta_mkrw": 0,
+      "landed_cost_change": 0.15,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 1.0154545454545527,
+      "operating_contribution_mkrw": -2166.7081818181723,
+      "break_even_units": 3447
+    },
+    {
+      "price_delta_mkrw": 1,
+      "landed_cost_change": -0.1,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 8.474545454545456,
+      "operating_contribution_mkrw": 7627.078181818184,
+      "break_even_units": 414
+    },
+    {
+      "price_delta_mkrw": 1,
+      "landed_cost_change": -0.05,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 7.164545454545458,
+      "operating_contribution_mkrw": 5907.048181818185,
+      "break_even_units": 489
+    },
+    {
+      "price_delta_mkrw": 1,
+      "landed_cost_change": 0,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 5.854545454545455,
+      "operating_contribution_mkrw": 4187.018181818183,
+      "break_even_units": 598
+    },
+    {
+      "price_delta_mkrw": 1,
+      "landed_cost_change": 0.05,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 4.544545454545453,
+      "operating_contribution_mkrw": 2466.9881818181802,
+      "break_even_units": 771
+    },
+    {
+      "price_delta_mkrw": 1,
+      "landed_cost_change": 0.1,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 3.2345454545454544,
+      "operating_contribution_mkrw": 746.9581818181814,
+      "break_even_units": 1083
+    },
+    {
+      "price_delta_mkrw": 1,
+      "landed_cost_change": 0.15,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 1.9245454545454592,
+      "operating_contribution_mkrw": -973.071818181812,
+      "break_even_units": 1819
+    },
+    {
+      "price_delta_mkrw": 2,
+      "landed_cost_change": -0.1,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 9.383636363636363,
+      "operating_contribution_mkrw": 8820.714545454544,
+      "break_even_units": 373
+    },
+    {
+      "price_delta_mkrw": 2,
+      "landed_cost_change": -0.05,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 8.073636363636364,
+      "operating_contribution_mkrw": 7100.6845454545455,
+      "break_even_units": 434
+    },
+    {
+      "price_delta_mkrw": 2,
+      "landed_cost_change": 0,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 6.763636363636362,
+      "operating_contribution_mkrw": 5380.654545454543,
+      "break_even_units": 518
+    },
+    {
+      "price_delta_mkrw": 2,
+      "landed_cost_change": 0.05,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 5.45363636363636,
+      "operating_contribution_mkrw": 3660.6245454545406,
+      "break_even_units": 642
+    },
+    {
+      "price_delta_mkrw": 2,
+      "landed_cost_change": 0.1,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 4.143636363636361,
+      "operating_contribution_mkrw": 1940.5945454545417,
+      "break_even_units": 845
+    },
+    {
+      "price_delta_mkrw": 2,
+      "landed_cost_change": 0.15,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 2.8336363636363657,
+      "operating_contribution_mkrw": 220.56454545454835,
+      "break_even_units": 1236
+    },
+    {
+      "price_delta_mkrw": 3,
+      "landed_cost_change": -0.1,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 10.292727272727276,
+      "operating_contribution_mkrw": 10014.350909090914,
+      "break_even_units": 341
+    },
+    {
+      "price_delta_mkrw": 3,
+      "landed_cost_change": -0.05,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 8.982727272727278,
+      "operating_contribution_mkrw": 8294.320909090915,
+      "break_even_units": 390
+    },
+    {
+      "price_delta_mkrw": 3,
+      "landed_cost_change": 0,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 7.6727272727272755,
+      "operating_contribution_mkrw": 6574.2909090909125,
+      "break_even_units": 457
+    },
+    {
+      "price_delta_mkrw": 3,
+      "landed_cost_change": 0.05,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 6.362727272727273,
+      "operating_contribution_mkrw": 4854.26090909091,
+      "break_even_units": 551
+    },
+    {
+      "price_delta_mkrw": 3,
+      "landed_cost_change": 0.1,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 5.0527272727272745,
+      "operating_contribution_mkrw": 3134.230909090911,
+      "break_even_units": 693
+    },
+    {
+      "price_delta_mkrw": 3,
+      "landed_cost_change": 0.15,
+      "volume_fixed": 1313,
+      "unit_contribution_mkrw": 3.7427272727272793,
+      "operating_contribution_mkrw": 1414.2009090909178,
+      "break_even_units": 936
+    }
+  ],
+  "volume_grid": [
+    {
+      "attainable_share": 0.01,
+      "outlets": 3,
+      "units": 597,
+      "operating_contribution_mkrw": -547.5636363636345
+    },
+    {
+      "attainable_share": 0.01,
+      "outlets": 4,
+      "units": 597,
+      "operating_contribution_mkrw": -547.5636363636345
+    },
+    {
+      "attainable_share": 0.01,
+      "outlets": 5,
+      "units": 597,
+      "operating_contribution_mkrw": -547.5636363636345
+    },
+    {
+      "attainable_share": 0.01,
+      "outlets": 6,
+      "units": 597,
+      "operating_contribution_mkrw": -547.5636363636345
+    },
+    {
+      "attainable_share": 0.01,
+      "outlets": 8,
+      "units": 597,
+      "operating_contribution_mkrw": -547.5636363636345
+    },
+    {
+      "attainable_share": 0.015,
+      "outlets": 3,
+      "units": 720,
+      "operating_contribution_mkrw": 60.72727272727525
+    },
+    {
+      "attainable_share": 0.015,
+      "outlets": 4,
+      "units": 895,
+      "operating_contribution_mkrw": 926.1818181818217
+    },
+    {
+      "attainable_share": 0.015,
+      "outlets": 5,
+      "units": 895,
+      "operating_contribution_mkrw": 926.1818181818217
+    },
+    {
+      "attainable_share": 0.015,
+      "outlets": 6,
+      "units": 895,
+      "operating_contribution_mkrw": 926.1818181818217
+    },
+    {
+      "attainable_share": 0.015,
+      "outlets": 8,
+      "units": 895,
+      "operating_contribution_mkrw": 926.1818181818217
+    },
+    {
+      "attainable_share": 0.02,
+      "outlets": 3,
+      "units": 720,
+      "operating_contribution_mkrw": 60.72727272727525
+    },
+    {
+      "attainable_share": 0.02,
+      "outlets": 4,
+      "units": 960,
+      "operating_contribution_mkrw": 1247.6363636363667
+    },
+    {
+      "attainable_share": 0.02,
+      "outlets": 5,
+      "units": 1194,
+      "operating_contribution_mkrw": 2404.872727272731
+    },
+    {
+      "attainable_share": 0.02,
+      "outlets": 6,
+      "units": 1194,
+      "operating_contribution_mkrw": 2404.872727272731
+    },
+    {
+      "attainable_share": 0.02,
+      "outlets": 8,
+      "units": 1194,
+      "operating_contribution_mkrw": 2404.872727272731
+    },
+    {
+      "attainable_share": 0.022,
+      "outlets": 3,
+      "units": 720,
+      "operating_contribution_mkrw": 60.72727272727525
+    },
+    {
+      "attainable_share": 0.022,
+      "outlets": 4,
+      "units": 960,
+      "operating_contribution_mkrw": 1247.6363636363667
+    },
+    {
+      "attainable_share": 0.022,
+      "outlets": 5,
+      "units": 1200,
+      "operating_contribution_mkrw": 2434.5454545454586
+    },
+    {
+      "attainable_share": 0.022,
+      "outlets": 6,
+      "units": 1313,
+      "operating_contribution_mkrw": 2993.3818181818224
+    },
+    {
+      "attainable_share": 0.022,
+      "outlets": 8,
+      "units": 1313,
+      "operating_contribution_mkrw": 2993.3818181818224
+    },
+    {
+      "attainable_share": 0.025,
+      "outlets": 3,
+      "units": 720,
+      "operating_contribution_mkrw": 60.72727272727525
+    },
+    {
+      "attainable_share": 0.025,
+      "outlets": 4,
+      "units": 960,
+      "operating_contribution_mkrw": 1247.6363636363667
+    },
+    {
+      "attainable_share": 0.025,
+      "outlets": 5,
+      "units": 1200,
+      "operating_contribution_mkrw": 2434.5454545454586
+    },
+    {
+      "attainable_share": 0.025,
+      "outlets": 6,
+      "units": 1440,
+      "operating_contribution_mkrw": 3621.4545454545505
+    },
+    {
+      "attainable_share": 0.025,
+      "outlets": 8,
+      "units": 1492,
+      "operating_contribution_mkrw": 3878.6181818181867
+    },
+    {
+      "attainable_share": 0.03,
+      "outlets": 3,
+      "units": 720,
+      "operating_contribution_mkrw": 60.72727272727525
+    },
+    {
+      "attainable_share": 0.03,
+      "outlets": 4,
+      "units": 960,
+      "operating_contribution_mkrw": 1247.6363636363667
+    },
+    {
+      "attainable_share": 0.03,
+      "outlets": 5,
+      "units": 1200,
+      "operating_contribution_mkrw": 2434.5454545454586
+    },
+    {
+      "attainable_share": 0.03,
+      "outlets": 6,
+      "units": 1440,
+      "operating_contribution_mkrw": 3621.4545454545505
+    },
+    {
+      "attainable_share": 0.03,
+      "outlets": 8,
+      "units": 1791,
+      "operating_contribution_mkrw": 5357.309090909097
+    },
+    {
+      "attainable_share": 0.04,
+      "outlets": 3,
+      "units": 720,
+      "operating_contribution_mkrw": 60.72727272727525
+    },
+    {
+      "attainable_share": 0.04,
+      "outlets": 4,
+      "units": 960,
+      "operating_contribution_mkrw": 1247.6363636363667
+    },
+    {
+      "attainable_share": 0.04,
+      "outlets": 5,
+      "units": 1200,
+      "operating_contribution_mkrw": 2434.5454545454586
+    },
+    {
+      "attainable_share": 0.04,
+      "outlets": 6,
+      "units": 1440,
+      "operating_contribution_mkrw": 3621.4545454545505
+    },
+    {
+      "attainable_share": 0.04,
+      "outlets": 8,
+      "units": 1920,
+      "operating_contribution_mkrw": 5995.272727272733
+    }
+  ],
+  "policy": [
+    {
+      "model": "ATTO 3",
+      "trim": "Plus",
+      "price_mkrw": 34.9,
+      "indicative_2026_price_factor": 1,
+      "indicative_announced_2027_price_factor": 1
+    },
+    {
+      "model": "EV3",
+      "trim": "Air Standard 17in",
+      "price_mkrw": 39.95,
+      "indicative_2026_price_factor": 1,
+      "indicative_announced_2027_price_factor": 1
+    },
+    {
+      "model": "SEALION 7",
+      "trim": "Base",
+      "price_mkrw": 44.9,
+      "indicative_2026_price_factor": 1,
+      "indicative_announced_2027_price_factor": 1
+    },
+    {
+      "model": "IONIQ 5",
+      "trim": "E-Value+ Standard",
+      "price_mkrw": 47.35,
+      "indicative_2026_price_factor": 1,
+      "indicative_announced_2027_price_factor": 1
+    },
+    {
+      "model": "Model Y",
+      "trim": "Premium RWD",
+      "price_mkrw": 49.99,
+      "indicative_2026_price_factor": 1,
+      "indicative_announced_2027_price_factor": 1
+    },
+    {
+      "model": "EV5",
+      "trim": "Air Standard 2WD 18in",
+      "price_mkrw": 41.83,
+      "indicative_2026_price_factor": 1,
+      "indicative_announced_2027_price_factor": 1
+    },
+    {
+      "model": "DOLPHIN",
+      "trim": "Active",
+      "price_mkrw": 29.2,
+      "indicative_2026_price_factor": 1,
+      "indicative_announced_2027_price_factor": 1
+    }
+  ],
+  "extended_checks": [
+    {
+      "check_name": "2025_unique_contiguous_months",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "2025_fuel_partition",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "2025_fuel_nonnegative",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "2025_source_fk",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "2025_annual_reconciliation",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "2025_monthly_yoy_denominator",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "2025_december_provenance",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "ops_budget_matches_base",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "ops_funnel_nonincreasing",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "ops_inventory_reconciliation",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "ops_profit_bridge",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "ops_all_records_labeled_simulated",
+      "failures": 0,
+      "status": "PASS"
+    },
+    {
+      "check_name": "channel_evidence_source_fk",
+      "failures": 0,
+      "status": "PASS"
+    }
+  ],
+  "monthly_2025": [
+    {
+      "month": "2025-01",
+      "total": 15229,
+      "bev": 635,
+      "hybrid": 11551,
+      "gasoline": 2834,
+      "diesel": 209,
+      "tesla": 5,
+      "byd": 0,
+      "source_id": "K25M01",
+      "observation_type": "reported",
+      "note": "BYD not listed; zero in published member table"
+    },
+    {
+      "month": "2025-02",
+      "total": 20199,
+      "bev": 3757,
+      "hybrid": 13013,
+      "gasoline": 3226,
+      "diesel": 203,
+      "tesla": 2222,
+      "byd": 0,
+      "source_id": "K25M02",
+      "observation_type": "reported",
+      "note": "Fuel table BEV 3757 reconciles total; displacement paragraph 3727 inconsistent"
+    },
+    {
+      "month": "2025-03",
+      "total": 25229,
+      "bev": 5658,
+      "hybrid": 15643,
+      "gasoline": 3632,
+      "diesel": 296,
+      "tesla": 2591,
+      "byd": 10,
+      "source_id": "K25M03",
+      "observation_type": "reported",
+      "note": "Member registration"
+    },
+    {
+      "month": "2025-04",
+      "total": 21495,
+      "bev": 3712,
+      "hybrid": 13691,
+      "gasoline": 3680,
+      "diesel": 412,
+      "tesla": 1447,
+      "byd": 543,
+      "source_id": "K25M04",
+      "observation_type": "reported",
+      "note": "Member registration"
+    },
+    {
+      "month": "2025-05",
+      "total": 28189,
+      "bev": 9533,
+      "hybrid": 15027,
+      "gasoline": 3280,
+      "diesel": 349,
+      "tesla": 6570,
+      "byd": 513,
+      "source_id": "K25M05",
+      "observation_type": "reported",
+      "note": "Member registration"
+    },
+    {
+      "month": "2025-06",
+      "total": 27779,
+      "bev": 9125,
+      "hybrid": 14916,
+      "gasoline": 3470,
+      "diesel": 268,
+      "tesla": 6377,
+      "byd": 220,
+      "source_id": "K25M06",
+      "observation_type": "reported",
+      "note": "Member registration"
+    },
+    {
+      "month": "2025-07",
+      "total": 27090,
+      "bev": 10193,
+      "hybrid": 13469,
+      "gasoline": 3103,
+      "diesel": 325,
+      "tesla": 7357,
+      "byd": 292,
+      "source_id": "K25M07",
+      "observation_type": "reported",
+      "note": "Member registration"
+    },
+    {
+      "month": "2025-08",
+      "total": 27304,
+      "bev": 10855,
+      "hybrid": 13442,
+      "gasoline": 2744,
+      "diesel": 263,
+      "tesla": 7974,
+      "byd": 369,
+      "source_id": "K25M08",
+      "observation_type": "reported",
+      "note": "Member registration"
+    },
+    {
+      "month": "2025-09",
+      "total": 32834,
+      "bev": 12898,
+      "hybrid": 16585,
+      "gasoline": 3112,
+      "diesel": 239,
+      "tesla": 9069,
+      "byd": 1020,
+      "source_id": "K25M09",
+      "observation_type": "reported",
+      "note": "Member registration"
+    },
+    {
+      "month": "2025-10",
+      "total": 24064,
+      "bev": 6922,
+      "hybrid": 14389,
+      "gasoline": 2619,
+      "diesel": 134,
+      "tesla": 4350,
+      "byd": 824,
+      "source_id": "K25M10",
+      "observation_type": "reported",
+      "note": "Member registration"
+    },
+    {
+      "month": "2025-11",
+      "total": 29357,
+      "bev": 10757,
+      "hybrid": 15064,
+      "gasoline": 3210,
+      "diesel": 326,
+      "tesla": 7632,
+      "byd": 1164,
+      "source_id": "K25M11",
+      "observation_type": "reported",
+      "note": "Member registration"
+    },
+    {
+      "month": "2025-12",
+      "total": 28608,
+      "bev": 7208,
+      "hybrid": 17428,
+      "gasoline": 3602,
+      "diesel": 370,
+      "tesla": 4322,
+      "byd": 1152,
+      "source_id": "K25FY",
+      "observation_type": "derived_residual",
+      "note": "Annual totals minus Jan-Nov; not independent December fuel or brand observation"
+    }
+  ],
+  "ytd": {
+    "import_total_2025": 278769,
+    "import_total_2026": 343871,
+    "bev_2025": 84045,
+    "bev_2026": 165868,
+    "bev_yoy": 0.9735617823784877,
+    "bev_share_2025": 0.3014861767269675,
+    "bev_share_2026": 0.48235530184284225,
+    "bev_share_change_pp": 18.086912511587478
+  },
+  "ytd_brands": [
+    {
+      "brand": "tesla",
+      "ytd2025": 55594,
+      "ytd2026": 111019,
+      "change": 55425,
+      "yoy": 0.9969601036083031,
+      "share2025_all_imports": 0.19942676552988317,
+      "share2026_all_imports": 0.32285072018285926
+    },
+    {
+      "brand": "byd",
+      "ytd2025": 4955,
+      "ytd2026": 23093,
+      "change": 18138,
+      "yoy": 3.660544904137235,
+      "share2025_all_imports": 0.01777457321294692,
+      "share2026_all_imports": 0.06715599745253308
+    },
+    {
+      "brand": "other_member_brands",
+      "ytd2025": 218220,
+      "ytd2026": 209759,
+      "change": -8461,
+      "yoy": -0.03877279809366696,
+      "share2025_all_imports": 0.7827986612571699,
+      "share2026_all_imports": 0.6099932823646077
+    }
+  ],
+  "monthly_yoy": [
+    {
+      "month": "2026-01",
+      "bev_2025": 635,
+      "bev_2026": 4430,
+      "bev_yoy": 5.9763779527559056,
+      "total_2025": 15229,
+      "total_2026": 20960,
+      "bev_share_2025": 0.041696762755269554,
+      "bev_share_2026": 0.21135496183206107
+    },
+    {
+      "month": "2026-02",
+      "bev_2025": 3757,
+      "bev_2026": 10819,
+      "bev_yoy": 1.8796912430130424,
+      "total_2025": 20199,
+      "total_2026": 27190,
+      "bev_share_2025": 0.185999306896381,
+      "bev_share_2026": 0.39790364104450165
+    },
+    {
+      "month": "2026-03",
+      "bev_2025": 5658,
+      "bev_2026": 16249,
+      "bev_yoy": 1.8718628490632732,
+      "total_2025": 25229,
+      "total_2026": 33970,
+      "bev_share_2025": 0.22426572595029529,
+      "bev_share_2026": 0.4783338239623197
+    },
+    {
+      "month": "2026-04",
+      "bev_2025": 3712,
+      "bev_2026": 18319,
+      "bev_yoy": 3.935075431034483,
+      "total_2025": 21495,
+      "total_2026": 33993,
+      "bev_share_2025": 0.17269132356361944,
+      "bev_share_2026": 0.5389050686906127
+    },
+    {
+      "month": "2026-05",
+      "bev_2025": 9533,
+      "bev_2026": 14520,
+      "bev_yoy": 0.5231301793769012,
+      "total_2025": 28189,
+      "total_2026": 29860,
+      "bev_share_2025": 0.3381815601830501,
+      "bev_share_2026": 0.48626925653047554
+    },
+    {
+      "month": "2026-06",
+      "bev_2025": 9125,
+      "bev_2026": 19453,
+      "bev_yoy": 1.131835616438356,
+      "total_2025": 27779,
+      "total_2026": 38059,
+      "bev_share_2025": 0.32848554663594803,
+      "bev_share_2026": 0.5111274599963215
+    },
+    {
+      "month": "2026-07",
+      "bev_2025": 10193,
+      "bev_2026": 15428,
+      "bev_yoy": 0.5135877563033455,
+      "total_2025": 27090,
+      "total_2026": 30976,
+      "bev_share_2025": 0.37626430417128093,
+      "bev_share_2026": 0.4980630165289256
+    },
+    {
+      "month": "2026-08",
+      "bev_2025": 10855,
+      "bev_2026": 15183,
+      "bev_yoy": 0.39871027176416396,
+      "total_2025": 27304,
+      "total_2026": 29817,
+      "bev_share_2025": 0.3975607969528274,
+      "bev_share_2026": 0.5092061575611229
+    },
+    {
+      "month": "2026-09",
+      "bev_2025": 12898,
+      "bev_2026": 18181,
+      "bev_yoy": 0.4095983873468756,
+      "total_2025": 32834,
+      "total_2026": 34904,
+      "bev_share_2025": 0.392824511177438,
+      "bev_share_2026": 0.5208858583543433
+    },
+    {
+      "month": "2026-10",
+      "bev_2025": 6922,
+      "bev_2026": 14424,
+      "bev_yoy": 1.0837908119040738,
+      "total_2025": 24064,
+      "total_2026": 31117,
+      "bev_share_2025": 0.2876496010638298,
+      "bev_share_2026": 0.4635408297715075
+    },
+    {
+      "month": "2026-11",
+      "bev_2025": 10757,
+      "bev_2026": 18862,
+      "bev_yoy": 0.7534628613925816,
+      "total_2025": 29357,
+      "total_2026": 33025,
+      "bev_share_2025": 0.36642027455121434,
+      "bev_share_2026": 0.5711430734292203
+    }
+  ],
+  "rolling_scores": [
+    {
+      "method": "trailing_3_mean",
+      "n": 8,
+      "mae": 2633.916666666667,
+      "wape": 0.15681575748554988,
+      "bias": -0.07144451886581825,
+      "december_forecast": 17155.666666666668,
+      "fy2026_estimate": 183023.66666666666
+    },
+    {
+      "method": "last_month",
+      "n": 8,
+      "mae": 3283.125,
+      "wape": 0.19546773833444966,
+      "bias": -0.019446304978789908,
+      "december_forecast": 18862,
+      "fy2026_estimate": 184730
+    },
+    {
+      "method": "rolling_6_mean",
+      "n": 8,
+      "mae": 3561.7708333333335,
+      "wape": 0.21205750291483716,
+      "bias": -0.16683411475775844,
+      "december_forecast": 16921.833333333332,
+      "fy2026_estimate": 182789.83333333334
+    },
+    {
+      "method": "seasonal_naive",
+      "n": 8,
+      "mae": 7546.875,
+      "wape": 0.44931904442956017,
+      "bias": -0.44931904442956017,
+      "december_forecast": 7208,
+      "fy2026_estimate": 173076
+    },
+    {
+      "method": "seasonal_ytd_scaled",
+      "n": 8,
+      "mae": 8269.510313982624,
+      "wape": 0.4923426546986753,
+      "bias": 0.3839738685110874,
+      "december_forecast": 14225.43332738414,
+      "fy2026_estimate": 180093.43332738415
+    }
+  ],
+  "rolling_predictions": [
+    {
+      "month": "2026-04",
+      "method": "last_month",
+      "actual": 18319,
+      "prediction": 16249,
+      "absolute_error": 2070,
+      "error": -2070
+    },
+    {
+      "month": "2026-04",
+      "method": "trailing_3_mean",
+      "actual": 18319,
+      "prediction": 10499.333333333334,
+      "absolute_error": 7819.666666666666,
+      "error": -7819.666666666666
+    },
+    {
+      "month": "2026-04",
+      "method": "rolling_6_mean",
+      "actual": 18319,
+      "prediction": 9397.5,
+      "absolute_error": 8921.5,
+      "error": -8921.5
+    },
+    {
+      "month": "2026-04",
+      "method": "seasonal_naive",
+      "actual": 18319,
+      "prediction": 3712,
+      "absolute_error": 14607,
+      "error": -14607
+    },
+    {
+      "month": "2026-04",
+      "method": "seasonal_ytd_scaled",
+      "actual": 18319,
+      "prediction": 11633.88815920398,
+      "absolute_error": 6685.11184079602,
+      "error": -6685.11184079602
+    },
+    {
+      "month": "2026-05",
+      "method": "last_month",
+      "actual": 14520,
+      "prediction": 18319,
+      "absolute_error": 3799,
+      "error": 3799
+    },
+    {
+      "month": "2026-05",
+      "method": "trailing_3_mean",
+      "actual": 14520,
+      "prediction": 15129,
+      "absolute_error": 609,
+      "error": 609
+    },
+    {
+      "month": "2026-05",
+      "method": "rolling_6_mean",
+      "actual": 14520,
+      "prediction": 11297,
+      "absolute_error": 3223,
+      "error": -3223
+    },
+    {
+      "month": "2026-05",
+      "method": "seasonal_naive",
+      "actual": 14520,
+      "prediction": 9533,
+      "absolute_error": 4987,
+      "error": -4987
+    },
+    {
+      "month": "2026-05",
+      "method": "seasonal_ytd_scaled",
+      "actual": 14520,
+      "prediction": 34508.46250544979,
+      "absolute_error": 19988.46250544979,
+      "error": 19988.46250544979
+    },
+    {
+      "month": "2026-06",
+      "method": "last_month",
+      "actual": 19453,
+      "prediction": 14520,
+      "absolute_error": 4933,
+      "error": -4933
+    },
+    {
+      "month": "2026-06",
+      "method": "trailing_3_mean",
+      "actual": 19453,
+      "prediction": 16362.666666666666,
+      "absolute_error": 3090.333333333334,
+      "error": -3090.333333333334
+    },
+    {
+      "month": "2026-06",
+      "method": "rolling_6_mean",
+      "actual": 19453,
+      "prediction": 11924.166666666666,
+      "absolute_error": 7528.833333333334,
+      "error": -7528.833333333334
+    },
+    {
+      "month": "2026-06",
+      "method": "seasonal_naive",
+      "actual": 19453,
+      "prediction": 9125,
+      "absolute_error": 10328,
+      "error": -10328
+    },
+    {
+      "month": "2026-06",
+      "method": "seasonal_ytd_scaled",
+      "actual": 19453,
+      "prediction": 25201.765400300494,
+      "absolute_error": 5748.765400300494,
+      "error": 5748.765400300494
+    },
+    {
+      "month": "2026-07",
+      "method": "last_month",
+      "actual": 15428,
+      "prediction": 19453,
+      "absolute_error": 4025,
+      "error": 4025
+    },
+    {
+      "month": "2026-07",
+      "method": "trailing_3_mean",
+      "actual": 15428,
+      "prediction": 17430.666666666668,
+      "absolute_error": 2002.6666666666679,
+      "error": 2002.6666666666679
+    },
+    {
+      "month": "2026-07",
+      "method": "rolling_6_mean",
+      "actual": 15428,
+      "prediction": 13965,
+      "absolute_error": 1463,
+      "error": -1463
+    },
+    {
+      "month": "2026-07",
+      "method": "seasonal_naive",
+      "actual": 15428,
+      "prediction": 10193,
+      "absolute_error": 5235,
+      "error": -5235
+    },
+    {
+      "month": "2026-07",
+      "method": "seasonal_ytd_scaled",
+      "actual": 15428,
+      "prediction": 26343.968846391115,
+      "absolute_error": 10915.968846391115,
+      "error": 10915.968846391115
+    },
+    {
+      "month": "2026-08",
+      "method": "last_month",
+      "actual": 15183,
+      "prediction": 15428,
+      "absolute_error": 245,
+      "error": 245
+    },
+    {
+      "month": "2026-08",
+      "method": "trailing_3_mean",
+      "actual": 15183,
+      "prediction": 16467,
+      "absolute_error": 1284,
+      "error": 1284
+    },
+    {
+      "month": "2026-08",
+      "method": "rolling_6_mean",
+      "actual": 15183,
+      "prediction": 15798,
+      "absolute_error": 615,
+      "error": 615
+    },
+    {
+      "month": "2026-08",
+      "method": "seasonal_naive",
+      "actual": 15183,
+      "prediction": 10855,
+      "absolute_error": 4328,
+      "error": -4328
+    },
+    {
+      "month": "2026-08",
+      "method": "seasonal_ytd_scaled",
+      "actual": 15183,
+      "prediction": 25274.244714054395,
+      "absolute_error": 10091.244714054395,
+      "error": 10091.244714054395
+    },
+    {
+      "month": "2026-09",
+      "method": "last_month",
+      "actual": 18181,
+      "prediction": 15183,
+      "absolute_error": 2998,
+      "error": -2998
+    },
+    {
+      "month": "2026-09",
+      "method": "trailing_3_mean",
+      "actual": 18181,
+      "prediction": 16688,
+      "absolute_error": 1493,
+      "error": -1493
+    },
+    {
+      "month": "2026-09",
+      "method": "rolling_6_mean",
+      "actual": 18181,
+      "prediction": 16525.333333333332,
+      "absolute_error": 1655.6666666666679,
+      "error": -1655.6666666666679
+    },
+    {
+      "month": "2026-09",
+      "method": "seasonal_naive",
+      "actual": 18181,
+      "prediction": 12898,
+      "absolute_error": 5283,
+      "error": -5283
+    },
+    {
+      "month": "2026-09",
+      "method": "seasonal_ytd_scaled",
+      "actual": 18181,
+      "prediction": 27596.769993267,
+      "absolute_error": 9415.769993267,
+      "error": 9415.769993267
+    },
+    {
+      "month": "2026-10",
+      "method": "last_month",
+      "actual": 14424,
+      "prediction": 18181,
+      "absolute_error": 3757,
+      "error": 3757
+    },
+    {
+      "month": "2026-10",
+      "method": "trailing_3_mean",
+      "actual": 14424,
+      "prediction": 16264,
+      "absolute_error": 1840,
+      "error": 1840
+    },
+    {
+      "month": "2026-10",
+      "method": "rolling_6_mean",
+      "actual": 14424,
+      "prediction": 16847.333333333332,
+      "absolute_error": 2423.333333333332,
+      "error": 2423.333333333332
+    },
+    {
+      "month": "2026-10",
+      "method": "seasonal_naive",
+      "actual": 14424,
+      "prediction": 6922,
+      "absolute_error": 7502,
+      "error": -7502
+    },
+    {
+      "month": "2026-10",
+      "method": "seasonal_ytd_scaled",
+      "actual": 14424,
+      "prediction": 13828.35494078293,
+      "absolute_error": 595.6450592170695,
+      "error": -595.6450592170695
+    },
+    {
+      "month": "2026-11",
+      "method": "last_month",
+      "actual": 18862,
+      "prediction": 14424,
+      "absolute_error": 4438,
+      "error": -4438
+    },
+    {
+      "month": "2026-11",
+      "method": "trailing_3_mean",
+      "actual": 18862,
+      "prediction": 15929.333333333334,
+      "absolute_error": 2932.666666666666,
+      "error": -2932.666666666666
+    },
+    {
+      "month": "2026-11",
+      "method": "rolling_6_mean",
+      "actual": 18862,
+      "prediction": 16198.166666666666,
+      "absolute_error": 2663.833333333334,
+      "error": -2663.833333333334
+    },
+    {
+      "month": "2026-11",
+      "method": "seasonal_naive",
+      "actual": 18862,
+      "prediction": 10757,
+      "absolute_error": 8105,
+      "error": -8105
+    },
+    {
+      "month": "2026-11",
+      "method": "seasonal_ytd_scaled",
+      "actual": 18862,
+      "prediction": 21577.11415238511,
+      "absolute_error": 2715.114152385111,
+      "error": 2715.114152385111
+    }
+  ],
+  "operating_records": [
+    {
+      "month": "2027-01",
+      "data_status": "SIMULATED",
+      "planned_leads": 0,
+      "planned_testdrives": 0,
+      "planned_orders": 0,
+      "planned_deliveries": 0,
+      "actual_leads": 0,
+      "actual_testdrives": 0,
+      "actual_orders": 0,
+      "delivery_candidates": 0,
+      "actual_deliveries": 0,
+      "delivery_variance": 0,
+      "planned_operating_mkrw": -700.0,
+      "actual_operating_mkrw": -710.0,
+      "operating_variance_mkrw": -10.0,
+      "planned_fixed_mkrw": 700,
+      "actual_fixed_mkrw": 710,
+      "net_price_mkrw": 35.54545454545455,
+      "variable_cost_mkrw": 30.599999999999998,
+      "unit_contribution_mkrw": 4.945454545454549,
+      "net_revenue_mkrw": 0.0,
+      "begin_stock": 0,
+      "receipts": 0,
+      "end_stock": 0,
+      "inventory_days_proxy": null,
+      "cumulative_planned_mkrw": -700.0,
+      "cumulative_actual_mkrw": -710.0,
+      "flags": "none"
+    },
+    {
+      "month": "2027-02",
+      "data_status": "SIMULATED",
+      "planned_leads": 0,
+      "planned_testdrives": 0,
+      "planned_orders": 0,
+      "planned_deliveries": 0,
+      "actual_leads": 0,
+      "actual_testdrives": 0,
+      "actual_orders": 0,
+      "delivery_candidates": 0,
+      "actual_deliveries": 0,
+      "delivery_variance": 0,
+      "planned_operating_mkrw": -650.0,
+      "actual_operating_mkrw": -680.0,
+      "operating_variance_mkrw": -30.0,
+      "planned_fixed_mkrw": 650,
+      "actual_fixed_mkrw": 680,
+      "net_price_mkrw": 35.54545454545455,
+      "variable_cost_mkrw": 30.599999999999998,
+      "unit_contribution_mkrw": 4.945454545454549,
+      "net_revenue_mkrw": 0.0,
+      "begin_stock": 0,
+      "receipts": 180,
+      "end_stock": 180,
+      "inventory_days_proxy": null,
+      "cumulative_planned_mkrw": -1350.0,
+      "cumulative_actual_mkrw": -1390.0,
+      "flags": "none"
+    },
+    {
+      "month": "2027-03",
+      "data_status": "SIMULATED",
+      "planned_leads": 1352,
+      "planned_testdrives": 338,
+      "planned_orders": 118,
+      "planned_deliveries": 100,
+      "actual_leads": 1244,
+      "actual_testdrives": 298,
+      "actual_orders": 104,
+      "delivery_candidates": 86,
+      "actual_deliveries": 86,
+      "delivery_variance": -14,
+      "planned_operating_mkrw": 279.5454545454549,
+      "actual_operating_mkrw": 191.70909090909106,
+      "operating_variance_mkrw": -87.83636363636384,
+      "planned_fixed_mkrw": 215,
+      "actual_fixed_mkrw": 225,
+      "net_price_mkrw": 35.54545454545455,
+      "variable_cost_mkrw": 30.7,
+      "unit_contribution_mkrw": 4.8454545454545475,
+      "net_revenue_mkrw": 3056.909090909091,
+      "begin_stock": 180,
+      "receipts": 100,
+      "end_stock": 194,
+      "inventory_days_proxy": 203.02325581395348,
+      "cumulative_planned_mkrw": -1070.454545454545,
+      "cumulative_actual_mkrw": -1198.2909090909088,
+      "flags": "lead_shortfall;testdrive_conversion;delivery_conversion;stock_days_gt_60"
+    },
+    {
+      "month": "2027-04",
+      "data_status": "SIMULATED",
+      "planned_leads": 1488,
+      "planned_testdrives": 372,
+      "planned_orders": 130,
+      "planned_deliveries": 110,
+      "actual_leads": 1428,
+      "actual_testdrives": 328,
+      "actual_orders": 111,
+      "delivery_candidates": 93,
+      "actual_deliveries": 93,
+      "delivery_variance": -17,
+      "planned_operating_mkrw": 329.00000000000034,
+      "actual_operating_mkrw": 216.3272727272731,
+      "operating_variance_mkrw": -112.67272727272723,
+      "planned_fixed_mkrw": 215,
+      "actual_fixed_mkrw": 225,
+      "net_price_mkrw": 35.54545454545455,
+      "variable_cost_mkrw": 30.799999999999997,
+      "unit_contribution_mkrw": 4.74545454545455,
+      "net_revenue_mkrw": 3305.727272727273,
+      "begin_stock": 194,
+      "receipts": 110,
+      "end_stock": 211,
+      "inventory_days_proxy": 106.08938547486035,
+      "cumulative_planned_mkrw": -741.4545454545447,
+      "cumulative_actual_mkrw": -981.9636363636357,
+      "flags": "testdrive_conversion;order_conversion;delivery_conversion;stock_days_gt_60"
+    },
+    {
+      "month": "2027-05",
+      "data_status": "SIMULATED",
+      "planned_leads": 1728,
+      "planned_testdrives": 432,
+      "planned_orders": 151,
+      "planned_deliveries": 128,
+      "actual_leads": 1693,
+      "actual_testdrives": 406,
+      "actual_orders": 133,
+      "delivery_candidates": 113,
+      "actual_deliveries": 113,
+      "delivery_variance": -15,
+      "planned_operating_mkrw": 418.01818181818226,
+      "actual_operating_mkrw": 274.3909090909088,
+      "operating_variance_mkrw": -143.62727272727346,
+      "planned_fixed_mkrw": 215,
+      "actual_fixed_mkrw": 230,
+      "net_price_mkrw": 35.36363636363636,
+      "variable_cost_mkrw": 30.9,
+      "unit_contribution_mkrw": 4.463636363636361,
+      "net_revenue_mkrw": 3996.0909090909086,
+      "begin_stock": 211,
+      "receipts": 125,
+      "end_stock": 223,
+      "inventory_days_proxy": 68.73287671232877,
+      "cumulative_planned_mkrw": -323.43636363636244,
+      "cumulative_actual_mkrw": -707.572727272727,
+      "flags": "testdrive_conversion;order_conversion;unit_margin;stock_days_gt_60"
+    },
+    {
+      "month": "2027-06",
+      "data_status": "SIMULATED",
+      "planned_leads": 1864,
+      "planned_testdrives": 466,
+      "planned_orders": 163,
+      "planned_deliveries": 138,
+      "actual_leads": 1901,
+      "actual_testdrives": 475,
+      "actual_orders": 147,
+      "delivery_candidates": 123,
+      "actual_deliveries": 123,
+      "delivery_variance": -15,
+      "planned_operating_mkrw": 467.47272727272775,
+      "actual_operating_mkrw": 279.36363636363524,
+      "operating_variance_mkrw": -188.10909090909252,
+      "planned_fixed_mkrw": 215,
+      "actual_fixed_mkrw": 235,
+      "net_price_mkrw": 35.18181818181817,
+      "variable_cost_mkrw": 31.0,
+      "unit_contribution_mkrw": 4.181818181818173,
+      "net_revenue_mkrw": 4327.363636363635,
+      "begin_stock": 223,
+      "receipts": 135,
+      "end_stock": 235,
+      "inventory_days_proxy": 64.28571428571428,
+      "cumulative_planned_mkrw": 144.0363636363653,
+      "cumulative_actual_mkrw": -428.20909090909174,
+      "flags": "order_conversion;delivery_conversion;unit_margin;stock_days_gt_60"
+    },
+    {
+      "month": "2027-07",
+      "data_status": "SIMULATED",
+      "planned_leads": 1876,
+      "planned_testdrives": 469,
+      "planned_orders": 164,
+      "planned_deliveries": 139,
+      "actual_leads": 1782,
+      "actual_testdrives": 463,
+      "actual_orders": 157,
+      "delivery_candidates": 135,
+      "actual_deliveries": 135,
+      "delivery_variance": -4,
+      "planned_operating_mkrw": 472.41818181818235,
+      "actual_operating_mkrw": 351.81818181818096,
+      "operating_variance_mkrw": -120.60000000000139,
+      "planned_fixed_mkrw": 215,
+      "actual_fixed_mkrw": 225,
+      "net_price_mkrw": 35.272727272727266,
+      "variable_cost_mkrw": 31.0,
+      "unit_contribution_mkrw": 4.272727272727266,
+      "net_revenue_mkrw": 4761.818181818181,
+      "begin_stock": 235,
+      "receipts": 100,
+      "end_stock": 200,
+      "inventory_days_proxy": 48.517520215633425,
+      "cumulative_planned_mkrw": 616.4545454545477,
+      "cumulative_actual_mkrw": -76.39090909091078,
+      "flags": "lead_shortfall;order_conversion;unit_margin"
+    },
+    {
+      "month": "2027-08",
+      "data_status": "SIMULATED",
+      "planned_leads": 1876,
+      "planned_testdrives": 469,
+      "planned_orders": 164,
+      "planned_deliveries": 139,
+      "actual_leads": 1876,
+      "actual_testdrives": 450,
+      "actual_orders": 157,
+      "delivery_candidates": 131,
+      "actual_deliveries": 131,
+      "delivery_variance": -8,
+      "planned_operating_mkrw": 472.41818181818235,
+      "actual_operating_mkrw": 313.527272727272,
+      "operating_variance_mkrw": -158.89090909091033,
+      "planned_fixed_mkrw": 215,
+      "actual_fixed_mkrw": 220,
+      "net_price_mkrw": 35.272727272727266,
+      "variable_cost_mkrw": 31.2,
+      "unit_contribution_mkrw": 4.072727272727267,
+      "net_revenue_mkrw": 4620.727272727272,
+      "begin_stock": 200,
+      "receipts": 130,
+      "end_stock": 199,
+      "inventory_days_proxy": 46.04113110539846,
+      "cumulative_planned_mkrw": 1088.8727272727301,
+      "cumulative_actual_mkrw": 237.13636363636124,
+      "flags": "testdrive_conversion;delivery_conversion;unit_margin"
+    },
+    {
+      "month": "2027-09",
+      "data_status": "SIMULATED",
+      "planned_leads": 1876,
+      "planned_testdrives": 469,
+      "planned_orders": 164,
+      "planned_deliveries": 139,
+      "actual_leads": 1951,
+      "actual_testdrives": 487,
+      "actual_orders": 175,
+      "delivery_candidates": 150,
+      "actual_deliveries": 144,
+      "delivery_variance": 5,
+      "planned_operating_mkrw": 472.41818181818235,
+      "actual_operating_mkrw": 407.05454545454563,
+      "operating_variance_mkrw": -65.36363636363672,
+      "planned_fixed_mkrw": 215,
+      "actual_fixed_mkrw": 220,
+      "net_price_mkrw": 35.45454545454545,
+      "variable_cost_mkrw": 31.099999999999998,
+      "unit_contribution_mkrw": 4.354545454545455,
+      "net_revenue_mkrw": 5105.454545454545,
+      "begin_stock": 199,
+      "receipts": 140,
+      "end_stock": 195,
+      "inventory_days_proxy": 42.804878048780495,
+      "cumulative_planned_mkrw": 1561.2909090909125,
+      "cumulative_actual_mkrw": 644.1909090909069,
+      "flags": "capacity_constraint;unit_margin"
+    },
+    {
+      "month": "2027-10",
+      "data_status": "SIMULATED",
+      "planned_leads": 1888,
+      "planned_testdrives": 472,
+      "planned_orders": 165,
+      "planned_deliveries": 140,
+      "actual_leads": 1850,
+      "actual_testdrives": 499,
+      "actual_orders": 169,
+      "delivery_candidates": 145,
+      "actual_deliveries": 144,
+      "delivery_variance": 4,
+      "planned_operating_mkrw": 477.36363636363683,
+      "actual_operating_mkrw": 440.8545454545455,
+      "operating_variance_mkrw": -36.509090909091356,
+      "planned_fixed_mkrw": 215,
+      "actual_fixed_mkrw": 215,
+      "net_price_mkrw": 35.45454545454545,
+      "variable_cost_mkrw": 30.9,
+      "unit_contribution_mkrw": 4.554545454545455,
+      "net_revenue_mkrw": 5105.454545454545,
+      "begin_stock": 195,
+      "receipts": 155,
+      "end_stock": 206,
+      "inventory_days_proxy": 44.248210023866356,
+      "cumulative_planned_mkrw": 2038.6545454545494,
+      "cumulative_actual_mkrw": 1085.0454545454522,
+      "flags": "order_conversion;capacity_constraint;unit_margin"
+    },
+    {
+      "month": "2027-11",
+      "data_status": "SIMULATED",
+      "planned_leads": 1888,
+      "planned_testdrives": 472,
+      "planned_orders": 165,
+      "planned_deliveries": 140,
+      "actual_leads": 1945,
+      "actual_testdrives": 505,
+      "actual_orders": 176,
+      "delivery_candidates": 153,
+      "actual_deliveries": 144,
+      "delivery_variance": 4,
+      "planned_operating_mkrw": 477.36363636363683,
+      "actual_operating_mkrw": 468.34545454545514,
+      "operating_variance_mkrw": -9.018181818181688,
+      "planned_fixed_mkrw": 215,
+      "actual_fixed_mkrw": 215,
+      "net_price_mkrw": 35.54545454545455,
+      "variable_cost_mkrw": 30.799999999999997,
+      "unit_contribution_mkrw": 4.74545454545455,
+      "net_revenue_mkrw": 5118.545454545455,
+      "begin_stock": 206,
+      "receipts": 145,
+      "end_stock": 207,
+      "inventory_days_proxy": 43.125,
+      "cumulative_planned_mkrw": 2516.0181818181863,
+      "cumulative_actual_mkrw": 1553.3909090909074,
+      "flags": "capacity_constraint"
+    },
+    {
+      "month": "2027-12",
+      "data_status": "SIMULATED",
+      "planned_leads": 1888,
+      "planned_testdrives": 472,
+      "planned_orders": 165,
+      "planned_deliveries": 140,
+      "actual_leads": 1907,
+      "actual_testdrives": 495,
+      "actual_orders": 173,
+      "delivery_candidates": 150,
+      "actual_deliveries": 144,
+      "delivery_variance": 4,
+      "planned_operating_mkrw": 477.36363636363683,
+      "actual_operating_mkrw": 482.7454545454548,
+      "operating_variance_mkrw": 5.381818181817948,
+      "planned_fixed_mkrw": 215,
+      "actual_fixed_mkrw": 215,
+      "net_price_mkrw": 35.54545454545455,
+      "variable_cost_mkrw": 30.7,
+      "unit_contribution_mkrw": 4.8454545454545475,
+      "net_revenue_mkrw": 5118.545454545455,
+      "begin_stock": 207,
+      "receipts": 140,
+      "end_stock": 203,
+      "inventory_days_proxy": 42.29166666666667,
+      "cumulative_planned_mkrw": 2993.3818181818233,
+      "cumulative_actual_mkrw": 2036.1363636363621,
+      "flags": "capacity_constraint"
+    }
+  ],
+  "operating_summary": {
+    "data_status": "SIMULATED",
+    "planned_deliveries": 1313,
+    "actual_deliveries": 1257,
+    "attainment": 0.9573495811119573,
+    "planned_net_revenue_mkrw": 46671.18181818182,
+    "actual_net_revenue_mkrw": 44516.63636363636,
+    "planned_operating_mkrw": 2993.3818181818224,
+    "actual_operating_mkrw": 2036.1363636363621,
+    "planned_unit_contribution_mkrw": 4.945454545454549,
+    "actual_unit_contribution_mkrw": 4.495732986186443,
+    "planned_leads": 17724,
+    "actual_leads": 17577,
+    "actual_testdrives": 4406,
+    "actual_orders": 1502,
+    "end_stock": 203,
+    "yearend_inventory_days_proxy": 42.29166666666667,
+    "cumulative_breakeven_month": "2027-08"
+  },
+  "operating_bridge": [
+    {
+      "driver": "volume",
+      "effect_mkrw": -276.9454545454547
+    },
+    {
+      "driver": "net_price",
+      "effect_mkrw": -164.0000000000062
+    },
+    {
+      "driver": "variable_cost",
+      "effect_mkrw": -401.30000000000285
+    },
+    {
+      "driver": "fixed_spend",
+      "effect_mkrw": -115
+    }
+  ],
+  "channel_evidence": [
+    {
+      "brand": "BYD",
+      "measure": "showrooms participating in December event",
+      "value": 38,
+      "as_of": "2026-12-05",
+      "source_id": "BYD_SHOW",
+      "notes": "OEM reported event locations; not necessarily comparable to number of dealers"
+    },
+    {
+      "brand": "BYD",
+      "measure": "passenger service locations",
+      "value": 22,
+      "as_of": "2026-12-28",
+      "source_id": "BYD_SERVICE",
+      "notes": "OEM press release; service coverage not guaranteed by count"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+test_economics (test_project.ProjectTests.test_economics) ... ok
+test_exact_bridges (test_project.ProjectTests.test_exact_bridges) ... ok
+test_html_structure (test_project.ProjectTests.test_html_structure) ... ok
+test_operating_case (test_project.ProjectTests.test_operating_case) ... ok
+test_reconciliation (test_project.ProjectTests.test_reconciliation) ... ok
+test_rolling_holdout (test_project.ProjectTests.test_rolling_holdout) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.022s
+
+OK
+{
+  "ytd_total": 343871,
+  "ytd_prior_total": 278769,
+  "ytd_bev": 165868,
+  "ytd_bev_share": 0.48235530184284225,
+  "ytd_tesla": 111019,
+  "ytd_byd": 23093,
+  "ytd_zeekr": 485,
+  "seoul_gyeonggi_private_share": 0.49783764842602984,
+  "fy26_annualized_import_bev": 180946.9090909091,
+  "nov_bev_yoy": 0.7534628613925816,
+  "nov_import_yoy": 0.12494464693258855,
+  "national_bev_2025_yoy": 0.504113728078831,
+  "national_2025_import_contribution": 0.5656605199924404,
+  "base_margin": 0.13913043478260878,
+  "base_unit_contribution_max_cost": 28.479803364951877
+}
+Downside 390 -2732.0 2667
+Base 1313 2993.38 708
+Upside 2640 16728.0 530
+checks: 18 passed

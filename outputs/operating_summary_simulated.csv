@@ -1,0 +1,2 @@
+﻿data_status,planned_deliveries,actual_deliveries,attainment,planned_net_revenue_mkrw,actual_net_revenue_mkrw,planned_operating_mkrw,actual_operating_mkrw,planned_unit_contribution_mkrw,actual_unit_contribution_mkrw,planned_leads,actual_leads,actual_testdrives,actual_orders,end_stock,yearend_inventory_days_proxy,cumulative_breakeven_month
+SIMULATED,1313,1257,0.9573495811119573,46671.18181818182,44516.63636363636,2993.3818181818224,2036.1363636363621,4.945454545454549,4.495732986186443,17724,17577,4406,1502,203,42.29166666666667,2027-08

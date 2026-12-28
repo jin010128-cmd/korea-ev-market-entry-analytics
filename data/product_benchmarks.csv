@@ -1,0 +1,8 @@
+brand,model,trim,segment,price_mkrw,range_km,battery_kwh,price_source_id,spec_source_id,as_of,notes
+BYD,ATTO 3,Plus,compact SUV,34.9,321,60.48,ATTO_PRICE,ATTO_SPEC,2026-12-28,Price live snapshot; catalog published earlier; confirm unchanged homologation
+Kia,EV3,Air Standard 17in,compact SUV,39.95,350,58.3,EV3_PRICE,EV3_SPEC,2026-12-28,Tax benefit applied; no purchase subsidy
+BYD,SEALION 7,Base,mid-size SUV,44.9,398,82,SEAL_PRICE,SEAL_SPEC,2026-12-28,Price live snapshot; 2025 launch trim specification; reconfirm homologation
+Hyundai,IONIQ 5,E-Value+ Standard,mid-size SUV,47.35,368,63,IONIQ_PRICE,IONIQ_SPEC,2026-12-01,2027 standard 2WD 19 inch; price after tax benefits; no subsidy
+Tesla,Model Y,Premium RWD,mid-size SUV,49.99,400,,TESLA_PRICE,TESLA_SPEC,2026-12-28,Price incl VAT excl extra taxes and fees; certified combined range; battery kWh unavailable
+Kia,EV5,Air Standard 2WD 18in,compact family SUV,41.83,351,60.3,EV5_PRICE,EV5_SPEC,2026-12-01,Current certified range; older launch estimate not used
+BYD,DOLPHIN,Active,small hatchback,29.2,354,,DOLPHIN_PRICE,DOLPHIN_SPEC,2026-12-29,Active trim price and launch certified combined range; battery kWh unverified
